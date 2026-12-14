@@ -130,7 +130,8 @@
       "priceValue": 12100,
       "priceSize": "30ml",
       "priceFetchedAt": "2026-12-07",
-      "priceIsFrom": true
+      "priceIsFrom": true,
+      "priceStaleRuns": 1
     },
     {
       "slug": "acqua-di-parma-1",
@@ -264,7 +265,7 @@
       "priceSize": "100ml",
       "priceFetchedAt": "2026-08-10",
       "priceSource": "rakuten",
-      "priceStaleRuns": 10
+      "priceStaleRuns": 11
     },
     {
       "slug": "dior-1",
@@ -284,7 +285,7 @@
         "daily"
       ],
       "priceTier": "high",
-      "price": "¥19,558",
+      "price": "¥19,448",
       "releaseYear": 1966,
       "verdict": "1966年の名作。シトラスにハーブと苔の渋みを通した、時代を超える紳士の清涼感。",
       "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/kousuiandco/cabinet/00_2/chr026-100_1.jpg?_ex=512x512",
@@ -380,9 +381,9 @@
       },
       "verifiedAt": "2026-07-18",
       "updatedAt": "2026-07-18",
-      "priceValue": 19558,
+      "priceValue": 19448,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -586,7 +587,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 18359,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -685,7 +686,7 @@
       "priceSource": "rakuten",
       "priceValue": 5588,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "hermes-2",
@@ -705,7 +706,7 @@
         "business"
       ],
       "priceTier": "high",
-      "price": "¥25,400",
+      "price": "¥24,830",
       "releaseYear": 1979,
       "verdict": "エルメスの伝統的コロン。緑がかった柑橘が瑞々しく、性別も世代も問わず使える清涼感。",
       "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/coscora/cabinet/03011640105.jpg?_ex=512x512",
@@ -771,9 +772,9 @@
         }
       ],
       "priceSource": "rakuten",
-      "priceValue": 25400,
+      "priceValue": 24830,
       "priceSize": "200ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "dior-2",
@@ -892,7 +893,7 @@
       "priceSource": "rakuten",
       "priceValue": 19680,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "ck-1",
@@ -1088,7 +1089,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 4763,
       "priceSize": "30ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -1234,7 +1235,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 5368,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -1427,7 +1428,7 @@
       "priceSource": "rakuten",
       "priceValue": 11500,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "nautica-1",
@@ -1528,7 +1529,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 3575,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -1646,7 +1647,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 27500,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -1766,7 +1767,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 23381,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -2001,7 +2002,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 17545,
       "priceSize": "60ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -2092,7 +2093,7 @@
       "priceSource": "rakuten",
       "priceValue": 4928,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "ysl-2",
@@ -2251,7 +2252,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 13970,
       "priceSize": "30ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceIsFrom": true
     },
@@ -2387,7 +2388,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 17480,
       "priceSize": "35ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceIsFrom": true
     },
@@ -2521,7 +2522,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 28050,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -2623,7 +2624,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 13673,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -2759,7 +2760,7 @@
       "priceSize": "60ml",
       "priceFetchedAt": "2026-11-16",
       "priceTier": "high",
-      "priceStaleRuns": 2
+      "priceStaleRuns": 3
     },
     {
       "slug": "gucci-5",
@@ -2842,11 +2843,10 @@
       "updatedAt": "2026-10-03",
       "priceSource": "rakuten",
       "priceTier": "high",
-      "price": "¥16,900",
-      "priceValue": 16900,
+      "price": "¥16,800",
+      "priceValue": 16800,
       "priceSize": "90ml",
-      "priceFetchedAt": "2026-11-16",
-      "priceStaleRuns": 2
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "gucci-6",
@@ -2916,7 +2916,7 @@
       "priceSize": "50ml",
       "priceFetchedAt": "2026-10-05",
       "priceTier": "mid",
-      "priceStaleRuns": 8
+      "priceStaleRuns": 9
     },
     {
       "slug": "jo-malone-2",
@@ -3045,7 +3045,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 6940,
       "priceSize": "30ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceIsFrom": true
     },
@@ -3148,7 +3148,7 @@
       "priceSource": "rakuten",
       "priceValue": 10540,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "jo-malone-3",
@@ -3277,7 +3277,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 12100,
       "priceSize": "30ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceIsFrom": true
     },
@@ -3517,7 +3517,7 @@
       "priceSource": "rakuten",
       "priceValue": 11902,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "azzaro-2",
@@ -3753,7 +3753,7 @@
       "priceValue": 14900,
       "priceSize": "50ml",
       "priceFetchedAt": "2026-08-10",
-      "priceStaleRuns": 10
+      "priceStaleRuns": 11
     },
     {
       "slug": "thierry-mugler-1",
@@ -3857,7 +3857,7 @@
       "priceSource": "rakuten",
       "priceValue": 14300,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "giorgio-armani-1",
@@ -3954,7 +3954,7 @@
       "priceSource": "rakuten",
       "priceValue": 14472,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "viktor-rolf-1",
@@ -4055,7 +4055,8 @@
       "priceValue": 19999,
       "priceSize": "90ml",
       "priceFetchedAt": "2026-12-07",
-      "priceSource": "rakuten"
+      "priceSource": "rakuten",
+      "priceStaleRuns": 1
     },
     {
       "slug": "prada-1",
@@ -4201,7 +4202,7 @@
       "priceSource": "rakuten",
       "priceValue": 15840,
       "priceSize": "80ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "carolina-herrera-1",
@@ -4446,7 +4447,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 19800,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -4519,10 +4520,10 @@
       "verifiedAt": "2026-08-10",
       "updatedAt": "2026-08-10",
       "priceSource": "rakuten",
-      "price": "¥17,440",
-      "priceValue": 17440,
+      "price": "¥17,020",
+      "priceValue": 17020,
       "priceSize": "60ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -4596,7 +4597,7 @@
       "price": "¥21,384",
       "priceValue": 21384,
       "priceSize": "60ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -4670,7 +4671,7 @@
       "price": "¥34,244",
       "priceValue": 34244,
       "priceSize": "60ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -4787,10 +4788,10 @@
       "verifiedAt": "2026-08-10",
       "updatedAt": "2026-08-10",
       "priceSource": "rakuten",
-      "price": "¥16,020",
-      "priceValue": 16020,
+      "price": "¥15,660",
+      "priceValue": 15660,
       "priceSize": "60ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -4922,7 +4923,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 12980,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -5052,7 +5053,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 26000,
       "priceSize": "60ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceIsFrom": true
     },
@@ -5273,7 +5274,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 16300,
       "priceSize": "90ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -5451,7 +5452,7 @@
       "price": "¥34,925",
       "priceValue": 34925,
       "priceSize": "70ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -5526,7 +5527,7 @@
       "price": "¥38,681",
       "priceValue": 38681,
       "priceSize": "70ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -5601,7 +5602,7 @@
       "price": "¥42,900",
       "priceValue": 42900,
       "priceSize": "70ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -5676,7 +5677,7 @@
       "price": "¥75,000",
       "priceValue": 75000,
       "priceSize": "70ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -5752,7 +5753,7 @@
       "price": "¥40,603",
       "priceValue": 40603,
       "priceSize": "70ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -5826,7 +5827,7 @@
       "price": "¥75,900",
       "priceValue": 75900,
       "priceSize": "70ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -5938,7 +5939,7 @@
       "priceSize": "100ml",
       "priceFetchedAt": "2026-10-12",
       "priceSource": "rakuten",
-      "priceStaleRuns": 7
+      "priceStaleRuns": 8
     },
     {
       "slug": "chanel-4",
@@ -6062,7 +6063,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 16180,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceIsFrom": true
     },
@@ -6226,7 +6227,7 @@
       "priceFetchedAt": "2026-11-30",
       "priceSource": "rakuten",
       "priceIsFrom": true,
-      "priceStaleRuns": 1
+      "priceStaleRuns": 2
     },
     {
       "slug": "dior-6",
@@ -6341,7 +6342,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 14400,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceIsFrom": true
     },
@@ -6562,7 +6563,7 @@
       "price": "¥62,707",
       "priceValue": 62707,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -6637,7 +6638,7 @@
       "price": "¥62,707",
       "priceValue": 62707,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -6710,7 +6711,7 @@
       "price": "¥62,707",
       "priceValue": 62707,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -6787,7 +6788,7 @@
       "priceSize": "50ml",
       "priceFetchedAt": "2026-08-10",
       "priceTier": "high",
-      "priceStaleRuns": 10
+      "priceStaleRuns": 11
     },
     {
       "slug": "creed-6",
@@ -6861,7 +6862,7 @@
       "price": "¥43,500",
       "priceValue": 43500,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -6935,7 +6936,7 @@
       "price": "¥49,875",
       "priceValue": 49875,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -7042,7 +7043,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 13750,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -7063,7 +7064,7 @@
         "formal"
       ],
       "priceTier": "high",
-      "price": "¥34,800",
+      "price": "¥34,980",
       "releaseYear": 2011,
       "verdict": "乾いた白檀とレザーの中性的な煙。唯一無二の存在感で、性別を超えて支持される。",
       "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/rush-mall/cabinet/point/p3/0704-0705/lelabo-004_n2.jpg?_ex=512x512",
@@ -7170,9 +7171,9 @@
       },
       "verifiedAt": "2026-07-18",
       "updatedAt": "2026-07-18",
-      "priceValue": 34800,
+      "priceValue": 34980,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -7277,7 +7278,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 22770,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -7365,7 +7366,7 @@
       "updatedAt": "2026-08-06",
       "priceValue": 29800,
       "priceSize": "75ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -7453,7 +7454,7 @@
       "updatedAt": "2026-08-06",
       "priceValue": 40910,
       "priceSize": "75ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -7541,7 +7542,7 @@
       "updatedAt": "2026-08-06",
       "priceValue": 33880,
       "priceSize": "75ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -7630,7 +7631,8 @@
       "priceValue": 28270,
       "priceSize": "75ml",
       "priceFetchedAt": "2026-12-07",
-      "priceSource": "rakuten"
+      "priceSource": "rakuten",
+      "priceStaleRuns": 1
     },
     {
       "slug": "byredo-1",
@@ -7751,7 +7753,7 @@
       "priceSource": "rakuten",
       "priceValue": 24420,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "dunhill-1",
@@ -7886,7 +7888,7 @@
       "priceSize": "100ml",
       "priceFetchedAt": "2026-10-12",
       "priceTier": "mid",
-      "priceStaleRuns": 7
+      "priceStaleRuns": 8
     },
     {
       "slug": "prada-2",
@@ -7987,7 +7989,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 26250,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -8075,7 +8077,7 @@
       "updatedAt": "2026-08-06",
       "priceValue": 16130,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -8165,7 +8167,7 @@
       "priceSize": "30ml",
       "priceFetchedAt": "2026-11-02",
       "priceSource": "rakuten",
-      "priceStaleRuns": 4
+      "priceStaleRuns": 5
     },
     {
       "slug": "prada-5",
@@ -8241,7 +8243,7 @@
       "priceSize": "100ml",
       "priceFetchedAt": "2026-11-16",
       "priceTier": "high",
-      "priceStaleRuns": 2
+      "priceStaleRuns": 3
     },
     {
       "slug": "prada-6",
@@ -8314,7 +8316,7 @@
       "price": "¥20,927",
       "priceValue": 20927,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -8400,7 +8402,7 @@
       "price": "¥28,600",
       "priceValue": 28600,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -8502,7 +8504,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 9850,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -8632,7 +8634,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 12100,
       "priceSize": "30ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceIsFrom": true
     },
@@ -8707,7 +8709,7 @@
       "price": "¥28,110",
       "priceValue": 28110,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -8837,7 +8839,7 @@
         "daily"
       ],
       "priceTier": "mid",
-      "price": "¥9,162",
+      "price": "¥9,231",
       "releaseYear": 1998,
       "verdict": "りんごとシナモンの温かみ。ビジネスマンの定番として長年支持される、堅実な一本。",
       "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/besba/cabinet/s4/hug-021.jpg?_ex=512x512",
@@ -8917,9 +8919,9 @@
       "verifiedAt": "2026-07-18",
       "updatedAt": "2026-07-18",
       "priceSource": "rakuten",
-      "priceValue": 9162,
+      "priceValue": 9231,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "hugo-boss-2",
@@ -8992,7 +8994,7 @@
       "price": "¥15,400",
       "priceValue": 15400,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -9067,7 +9069,7 @@
       "price": "¥14,850",
       "priceValue": 14850,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -9136,7 +9138,7 @@
       "price": "¥20,999",
       "priceValue": 20999,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -9205,7 +9207,7 @@
       "price": "¥10,346",
       "priceValue": 10346,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "mid"
     },
     {
@@ -9308,7 +9310,7 @@
       "price": "¥10,376",
       "priceValue": 10376,
       "priceSize": "75ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "mid"
     },
     {
@@ -9583,7 +9585,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 12960,
       "priceSize": "10ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceIsFrom": true
     },
@@ -9659,7 +9661,7 @@
       "price": "¥44,625",
       "priceValue": 44625,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -9733,7 +9735,7 @@
       "price": "¥24,872",
       "priceValue": 24872,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -9806,10 +9808,10 @@
       "verifiedAt": "2026-08-09",
       "updatedAt": "2026-08-09",
       "priceSource": "rakuten",
-      "price": "¥35,670",
-      "priceValue": 35670,
+      "price": "¥34,860",
+      "priceValue": 34860,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -9883,7 +9885,7 @@
       "price": "¥57,767",
       "priceValue": 57767,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -9958,7 +9960,7 @@
       "priceSource": "rakuten",
       "priceValue": 13500,
       "priceSize": "110ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "chanel-5",
@@ -10059,7 +10061,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 24640,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -10080,7 +10082,7 @@
         "date"
       ],
       "priceTier": "high",
-      "price": "¥17,940",
+      "price": "¥18,090",
       "releaseYear": 1919,
       "verdict": "桃と苔の対比が生む憂いの香り。1919年から愛される、シプレの完成形と称される傑作。",
       "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/hline-international/cabinet/strawberrynet/2015_11/img372656.jpg?_ex=512x512",
@@ -10163,9 +10165,9 @@
       ],
       "verifiedAt": "2026-07-18",
       "updatedAt": "2026-07-18",
-      "priceValue": 17940,
+      "priceValue": 18090,
       "priceSize": "75ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -10267,7 +10269,7 @@
       "price": "¥19,800",
       "priceValue": 19800,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -10385,7 +10387,7 @@
       "price": "¥17,704",
       "priceValue": 17704,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -10471,7 +10473,7 @@
       "price": "¥18,150",
       "priceValue": 18150,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -10575,7 +10577,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 22480,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -10752,7 +10754,7 @@
       "priceSource": "rakuten",
       "priceValue": 12966,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "le-labo-2",
@@ -10888,7 +10890,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 16200,
       "priceSize": "15ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceIsFrom": true
     },
@@ -11080,7 +11082,7 @@
       "updatedAt": "2026-08-06",
       "priceValue": 14190,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -11168,7 +11170,7 @@
       "updatedAt": "2026-08-06",
       "priceValue": 18150,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -11286,7 +11288,7 @@
       "price": "¥9,933",
       "priceValue": 9933,
       "priceSize": "30ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "mid"
     },
     {
@@ -11403,7 +11405,7 @@
       "price": "¥24,970",
       "priceValue": 24970,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -11488,7 +11490,7 @@
       "price": "¥12,780",
       "priceValue": 12780,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -11648,7 +11650,7 @@
       "updatedAt": "2026-07-18",
       "priceValue": 20410,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -11773,7 +11775,7 @@
         "daily"
       ],
       "priceTier": "high",
-      "price": "¥18,580",
+      "price": "¥24,200",
       "verdict": "柚子と海風のグリーン。生っぽい清涼感で、香りで涼を演出したい蒸し暑い日に効く。",
       "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/cosme-venus/cabinet/skuimage/topimage/9319944006568-set.jpg?_ex=512x512",
       "concentration": {
@@ -11844,11 +11846,10 @@
       ],
       "verifiedAt": "2026-07-18",
       "updatedAt": "2026-07-18",
-      "priceValue": 18580,
+      "priceValue": 24200,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-08-10",
-      "priceSource": "rakuten",
-      "priceStaleRuns": 10
+      "priceFetchedAt": "2026-12-14",
+      "priceSource": "rakuten"
     },
     {
       "slug": "davidoff-1",
@@ -11969,7 +11970,7 @@
         "sports"
       ],
       "priceTier": "high",
-      "price": "¥21,120",
+      "price": "¥23,980",
       "releaseYear": 1996,
       "verdict": "海そのものを思わせる透明感。爽やかさの代名詞で、夏のメンズ香水の絶対王者。",
       "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/kousuimonogatari/cabinet/77/924377_1.jpg?_ex=512x512",
@@ -12047,9 +12048,9 @@
       },
       "verifiedAt": "2026-07-18",
       "updatedAt": "2026-07-18",
-      "priceValue": 21120,
+      "priceValue": 23980,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -12180,10 +12181,10 @@
       "verifiedAt": "2026-08-10",
       "updatedAt": "2026-08-10",
       "priceSource": "rakuten",
-      "price": "¥16,200",
-      "priceValue": 16200,
+      "price": "¥15,830",
+      "priceValue": 15830,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -12253,7 +12254,7 @@
       "needsCorrectLink": true,
       "priceValue": 13200,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "bvlgari-3",
@@ -12326,7 +12327,7 @@
       "priceSource": "rakuten",
       "priceValue": 13790,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "bvlgari-4",
@@ -12425,8 +12426,9 @@
       "sources": [],
       "verifiedAt": "2026-10-03",
       "updatedAt": "2026-10-03",
-      "priceSource": "manual-stale",
-      "priceTier": "high"
+      "priceSource": "manual",
+      "priceTier": "high",
+      "priceSizeMismatch": true
     },
     {
       "slug": "bvlgari-5",
@@ -12543,7 +12545,7 @@
       "price": "¥13,338",
       "priceValue": 13338,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -12619,7 +12621,7 @@
       "price": "¥11,990",
       "priceValue": 11990,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "mid"
     },
     {
@@ -13141,7 +13143,7 @@
       "price": "¥12,430",
       "priceValue": 12430,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -13211,7 +13213,7 @@
       "price": "¥21,793",
       "priceValue": 21793,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -13417,7 +13419,7 @@
       "priceSource": "rakuten",
       "priceValue": 16780,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "loewe-2",
@@ -13504,7 +13506,7 @@
       "updatedAt": "2026-08-04",
       "priceValue": 18800,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -13677,7 +13679,7 @@
       "updatedAt": "2026-08-04",
       "priceValue": 30412,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -13770,7 +13772,7 @@
       "price": "¥29,500",
       "priceValue": 29500,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceTier": "high"
     },
     {
@@ -13859,7 +13861,8 @@
       "priceValue": 7018,
       "priceSize": "125ml",
       "priceFetchedAt": "2026-12-07",
-      "priceSource": "rakuten"
+      "priceSource": "rakuten",
+      "priceStaleRuns": 1
     },
     {
       "slug": "ralph-lauren-2",
@@ -13948,7 +13951,7 @@
       "priceSize": "30ml",
       "priceFetchedAt": "2026-08-10",
       "priceSource": "rakuten",
-      "priceStaleRuns": 10
+      "priceStaleRuns": 11
     },
     {
       "slug": "ralph-lauren-3",
@@ -14035,7 +14038,7 @@
       "updatedAt": "2026-08-04",
       "priceValue": 9570,
       "priceSize": "125ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -14123,7 +14126,7 @@
       "updatedAt": "2026-08-04",
       "priceValue": 9966,
       "priceSize": "125ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -14211,7 +14214,7 @@
       "updatedAt": "2026-08-04",
       "priceValue": 19250,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -14299,7 +14302,7 @@
       "updatedAt": "2026-08-04",
       "priceValue": 23650,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten"
     },
     {
@@ -14366,10 +14369,10 @@
       ],
       "verifiedAt": "2026-08-05",
       "updatedAt": "2026-08-05",
-      "price": "¥8,498",
-      "priceValue": 8498,
+      "price": "¥8,278",
+      "priceValue": 8278,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceTier": "mid"
     },
@@ -14443,7 +14446,7 @@
       "priceFetchedAt": "2026-11-16",
       "priceSource": "rakuten",
       "priceTier": "mid",
-      "priceStaleRuns": 2
+      "priceStaleRuns": 3
     },
     {
       "slug": "lacoste-l1212-blanc-eau-fraiche-edt-50",
@@ -14519,10 +14522,10 @@
       ],
       "verifiedAt": "2026-08-05",
       "updatedAt": "2026-08-05",
-      "price": "¥7,398",
-      "priceValue": 7398,
+      "price": "¥7,178",
+      "priceValue": 7178,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceTier": "mid"
     },
@@ -14590,10 +14593,10 @@
       ],
       "verifiedAt": "2026-08-05",
       "updatedAt": "2026-08-05",
-      "price": "¥13,999",
-      "priceValue": 13999,
+      "price": "¥13,640",
+      "priceValue": 13640,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceTier": "high"
     },
@@ -14699,7 +14702,7 @@
       "priceSize": "100ml",
       "priceFetchedAt": "2026-11-30",
       "priceTier": "mid",
-      "priceStaleRuns": 1
+      "priceStaleRuns": 2
     },
     {
       "slug": "j-scent-1",
@@ -14800,7 +14803,7 @@
       },
       "priceValue": 4950,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-2",
@@ -14902,7 +14905,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-3",
@@ -15002,7 +15005,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-4",
@@ -15103,7 +15106,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-5",
@@ -15204,7 +15207,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-6",
@@ -15305,7 +15308,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-7",
@@ -15406,7 +15409,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-8",
@@ -15507,7 +15510,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-9",
@@ -15607,7 +15610,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-10",
@@ -15708,7 +15711,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-11",
@@ -15809,7 +15812,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-12",
@@ -15910,7 +15913,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-13",
@@ -16011,7 +16014,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-14",
@@ -16111,7 +16114,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-15",
@@ -16212,7 +16215,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-16",
@@ -16313,7 +16316,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-17",
@@ -16414,7 +16417,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-18",
@@ -16515,7 +16518,7 @@
       },
       "priceValue": 5995,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-19",
@@ -16616,7 +16619,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-20",
@@ -16717,7 +16720,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-21",
@@ -16818,7 +16821,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-22",
@@ -16920,7 +16923,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "j-scent-23",
@@ -17021,7 +17024,7 @@
       },
       "priceValue": 6215,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "kitowa-1",
@@ -17123,7 +17126,7 @@
       },
       "priceValue": 29040,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "kitowa-2",
@@ -17224,7 +17227,7 @@
       },
       "priceValue": 29040,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "kitowa-3",
@@ -17335,7 +17338,7 @@
       "priceValue": 29040,
       "priceSize": "50ml",
       "priceFetchedAt": "2026-11-16",
-      "priceStaleRuns": 2
+      "priceStaleRuns": 3
     },
     {
       "slug": "kitowa-4",
@@ -17444,7 +17447,7 @@
       },
       "priceValue": 29040,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "shiro-2",
@@ -17679,7 +17682,7 @@
       },
       "priceValue": 4400,
       "priceSize": "15ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "aux-paradis-2",
@@ -17776,7 +17779,7 @@
       },
       "priceValue": 4090,
       "priceSize": "15ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "aux-paradis-3",
@@ -17874,7 +17877,7 @@
       },
       "priceValue": 4090,
       "priceSize": "15ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "aux-paradis-4",
@@ -17971,7 +17974,7 @@
       },
       "priceValue": 4090,
       "priceSize": "15ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "aux-paradis-5",
@@ -18069,7 +18072,7 @@
       },
       "priceValue": 4090,
       "priceSize": "15ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "aux-paradis-6",
@@ -18155,7 +18158,7 @@
       },
       "priceValue": 4510,
       "priceSize": "15ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "aux-paradis-7",
@@ -18252,7 +18255,7 @@
       },
       "priceValue": 4090,
       "priceSize": "15ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "kitowa-5",
@@ -18350,7 +18353,7 @@
       },
       "priceValue": 36300,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "kitowa-6",
@@ -18447,7 +18450,7 @@
       },
       "priceValue": 36300,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "kitowa-7",
@@ -18544,7 +18547,7 @@
       },
       "priceValue": 36300,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "kitowa-8",
@@ -18642,7 +18645,7 @@
       },
       "priceValue": 36300,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "kitowa-9",
@@ -18739,7 +18742,7 @@
       },
       "priceValue": 43560,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "cdg-2",
@@ -18827,7 +18830,7 @@
       "updatedAt": "2026-09-24",
       "priceValue": 36300,
       "priceSize": "80ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "cdg-3",
@@ -18913,7 +18916,7 @@
       "updatedAt": "2026-09-24",
       "priceValue": 33000,
       "priceSize": "200ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "cdg-1",
@@ -19003,7 +19006,7 @@
       "priceTier": "high",
       "verifiedAt": "2026-09-24",
       "updatedAt": "2026-09-24",
-      "priceStaleRuns": 2
+      "priceStaleRuns": 3
     },
     {
       "slug": "cdg-4",
@@ -19094,7 +19097,7 @@
       "priceTier": "high",
       "verifiedAt": "2026-09-24",
       "updatedAt": "2026-09-24",
-      "priceStaleRuns": 10
+      "priceStaleRuns": 11
     },
     {
       "slug": "cdg-5",
@@ -19271,7 +19274,7 @@
       "priceTier": "high",
       "verifiedAt": "2026-09-24",
       "updatedAt": "2026-09-24",
-      "priceStaleRuns": 3
+      "priceStaleRuns": 4
     },
     {
       "slug": "cdg-7",
@@ -19356,7 +19359,7 @@
       "price": "¥21,450",
       "priceValue": 21450,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceTier": "high",
       "verifiedAt": "2026-09-24",
@@ -19446,7 +19449,7 @@
       "price": "¥23,650",
       "priceValue": 23650,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceTier": "high",
       "verifiedAt": "2026-09-24",
@@ -19621,7 +19624,7 @@
       "price": "¥23,100",
       "priceValue": 23100,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceTier": "high",
       "verifiedAt": "2026-09-24",
@@ -19712,7 +19715,7 @@
       "price": "¥22,000",
       "priceValue": 22000,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceTier": "high",
       "verifiedAt": "2026-09-24",
@@ -19802,7 +19805,7 @@
       "price": "¥22,000",
       "priceValue": 22000,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceTier": "high",
       "verifiedAt": "2026-09-24",
@@ -19891,7 +19894,7 @@
       "price": "¥24,200",
       "priceValue": 24200,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceTier": "high",
       "verifiedAt": "2026-09-24",
@@ -19981,7 +19984,7 @@
       "price": "¥22,000",
       "priceValue": 22000,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceTier": "high",
       "verifiedAt": "2026-09-24",
@@ -20069,7 +20072,7 @@
       "price": "¥29,150",
       "priceValue": 29150,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "priceSource": "rakuten",
       "priceTier": "high",
       "verifiedAt": "2026-09-24",
@@ -20162,7 +20165,7 @@
       "priceSize": "125ml",
       "priceFetchedAt": "2026-11-02",
       "priceSource": "rakuten",
-      "priceStaleRuns": 4
+      "priceStaleRuns": 5
     },
     {
       "slug": "issey-miyake-2",
@@ -20253,7 +20256,7 @@
       "priceSize": "125ml",
       "priceFetchedAt": "2026-11-02",
       "priceSource": "rakuten",
-      "priceStaleRuns": 4
+      "priceStaleRuns": 5
     },
     {
       "slug": "issey-miyake-3",
@@ -20349,7 +20352,8 @@
       "price": "¥6,655",
       "priceValue": 6655,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-07",
+      "priceStaleRuns": 1
     },
     {
       "slug": "issey-miyake-4",
@@ -20437,7 +20441,7 @@
       "price": "¥16,190",
       "priceValue": 16190,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07"
+      "priceFetchedAt": "2026-12-14"
     },
     {
       "slug": "issey-miyake-5",
@@ -20526,7 +20530,7 @@
       "priceValue": 7280,
       "priceSize": "50ml",
       "priceFetchedAt": "2026-10-12",
-      "priceStaleRuns": 7
+      "priceStaleRuns": 8
     },
     {
       "slug": "hermes-h24-edt",
@@ -20548,7 +20552,7 @@
       "priceSource": "rakuten",
       "priceValue": 8283,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "verdict": "クラリセージ、スイセン、ローズウッド、スクラレンを公表。H24 EDPとは濃度だけでなく、公表されている主な素材の違いから比較したい。",
       "img": "https://shop.r10s.jp/kousuiandco/cabinet/50/her056-050_1.jpg",
       "designImage": "/img/products/catalogue-fallback.svg",
@@ -20642,11 +20646,11 @@
         "daily"
       ],
       "priceTier": "mid",
-      "price": "¥10,001",
+      "price": "¥10,606",
       "priceSource": "rakuten",
-      "priceValue": 10001,
+      "priceValue": 10606,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "verdict": "セージ、モス、スクラレンという公式説明の軸を持つH24。EDTのスイセンやローズウッドの構成と並べ、試香して選ぶための候補。",
       "img": "https://shop.r10s.jp/besba/cabinet/s22/hms-469.jpg",
       "designImage": "/img/products/catalogue-fallback.svg",
@@ -20744,7 +20748,7 @@
       "priceSource": "rakuten",
       "priceValue": 8360,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "verdict": "グレープフルーツとシダーに、火打石を思わせる要素を組み合わせた構成。H24の植物的な素材との違いを、同じブランド内で比較できる。",
       "img": "https://shop.r10s.jp/per-bestone/cabinet/item06/he050-003.jpg",
       "designImage": "/img/products/catalogue-fallback.svg",
@@ -20919,7 +20923,8 @@
           "verifiedAt": "2026-11-28",
           "type": "product"
         }
-      }
+      },
+      "priceStaleRuns": 1
     },
     {
       "slug": "byredo-mojave-ghost-edp",
@@ -21019,7 +21024,8 @@
           "verifiedAt": "2026-11-28",
           "type": "product"
         }
-      }
+      },
+      "priceStaleRuns": 1
     },
     {
       "slug": "le-labo-bergamote-22-edp",
@@ -21117,7 +21123,7 @@
           "type": "product"
         }
       },
-      "priceStaleRuns": 1
+      "priceStaleRuns": 2
     },
     {
       "slug": "prada-luna-rossa-edt",
@@ -21139,7 +21145,7 @@
       "priceSource": "rakuten",
       "priceValue": 11580,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "verdict": "ラベンダーとスペアミント、アンバーアコードが公表されるルナロッサのオリジナル。カーボンやオーシャンとは別作品として、中心となる素材を比較したい。",
       "img": "https://shop.r10s.jp/a-price/cabinet/pics/1087/3614273478755.jpg",
       "designImage": "/img/products/catalogue-fallback.svg",
@@ -21239,7 +21245,7 @@
       "priceSource": "rakuten",
       "priceValue": 10274,
       "priceSize": "60ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "verdict": "ベルガモットやジンジャーから、ラベンダー、クラリセージ、シダーウッドへ。MYSLFやラ ニュイ ド ロムとはシリーズを分けて比較する候補。",
       "img": "https://shop.r10s.jp/kousuiandco/cabinet/60/ysl037-060_1.jpg",
       "designImage": "/img/products/catalogue-fallback.svg",
@@ -21339,7 +21345,7 @@
       "priceSource": "rakuten",
       "priceValue": 6479,
       "priceSize": "60ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "verdict": "ベルガモットとスパイスからラベンダー、クラリセージへ進み、ウッドとトンカにつながる構成。L.12.12 ブランとは別シリーズとして選ぶ。",
       "img": "https://shop.r10s.jp/kousuiandco/cabinet/60/lac035-060_1.jpg",
       "designImage": "/img/products/catalogue-fallback.svg",
@@ -21436,7 +21442,7 @@
       "priceSource": "rakuten",
       "priceValue": 19525,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "verdict": "ユズ、グリーンマンダリン、タイム、フランボワーズを公表。花主体のオー ローズと対比して、柑橘とハーブを入口にする選び方ができる。",
       "img": "https://shop.r10s.jp/besba/cabinet/s21/dte-117.jpg",
       "designImage": "/img/products/catalogue-fallback.svg",
@@ -21534,7 +21540,7 @@
       "priceSource": "rakuten",
       "priceValue": 27005,
       "priceSize": "75ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "verdict": "二種のローズにカモミール、ライチ、アーティチョークを組み合わせるEDP。オー ローズのEDTと濃度だけで同一視せず、素材構成も確かめたい。",
       "img": "https://shop.r10s.jp/kousuiandco/cabinet/75/dip032-075_1.jpg",
       "designImage": "/img/products/catalogue-fallback.svg",
@@ -21631,7 +21637,7 @@
       "priceSource": "rakuten",
       "priceValue": 18290,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "verdict": "ホワイトムスク、ミモザ、ブロンドウッド、ライススチームのアコードを公表。柑橘主体のオイエドとは別の軸で、ムスクと穀物を思わせる要素を比べたい。",
       "img": "https://shop.r10s.jp/sunbrand-select/cabinet/fragrance/diplepaedt50.jpg",
       "designImage": "/img/products/catalogue-fallback.svg",
@@ -21728,7 +21734,7 @@
       "priceSource": "rakuten",
       "priceValue": 4565,
       "priceSize": "80ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "verdict": "オレンジとスパイシーウッディという公式の説明を入口にする一本。4711 オーデコロンとは名称も濃度も分けて比較する。",
       "img": "https://shop.r10s.jp/kousuiandco/cabinet/80/zet003-080_1.jpg",
       "designImage": "/img/products/catalogue-fallback.svg",
@@ -21826,7 +21832,7 @@
       "priceSource": "rakuten",
       "priceValue": 5250,
       "priceSize": "30ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "verdict": "シトラスリーフ、ガーデニアペタル、サンダルウッドが公表される212 メン。バッドボーイとは別ラインとして、花とウッドの組み合わせを確認したい。",
       "img": "https://shop.r10s.jp/benavi/cabinet/04/he0004sm_1.jpg",
       "designImage": "/img/products/catalogue-fallback.svg",
@@ -22001,7 +22007,8 @@
           "verifiedAt": "2026-11-28",
           "type": "product"
         }
-      }
+      },
+      "priceStaleRuns": 1
     },
     {
       "slug": "chanel-allure-homme-edt",
@@ -22023,7 +22030,7 @@
       "priceSource": "rakuten",
       "priceValue": 15940,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "verdict": "マンダリン、コリアンダー、セダー、トンカなどを公表するアリュール オム。アリュール オム スポーツではないオリジナルを探すときの比較候補。",
       "img": "https://shop.r10s.jp/osharecafe/cabinet/product_osk/fr_images/6001546.jpg",
       "designImage": "/img/products/catalogue-fallback.svg",
@@ -22123,7 +22130,7 @@
       "priceSource": "rakuten",
       "priceValue": 37275,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "verdict": "柑橘からガンパウダーやジュニパー、スパイスへ進み、ウッドにつながる構成。アバントゥスとは主な素材の違いから比べたい。",
       "img": "https://shop.r10s.jp/diogreco/cabinet/07135627/compass1589420592.jpg",
       "designImage": "/img/products/catalogue-fallback.svg",
@@ -22222,7 +22229,7 @@
       "priceSource": "rakuten",
       "priceValue": 5180,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "verdict": "ホワイトティーとアイリスを、ウッドやムスクでつなぐ構成。グリーンティーとの比較では、柑橘だけでなく花と余韻の違いを試したい。",
       "img": "https://shop.r10s.jp/premoa/cabinet/pics/735/0085805557331.jpg",
       "designImage": "/img/products/catalogue-fallback.svg",
@@ -22322,7 +22329,7 @@
       "priceSource": "rakuten",
       "priceValue": 3784,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "verdict": "ライラックとピーチの花に、茶葉とホワイトムスクを合わせた構成。ジャンヌ ランバンの果実主体の入口と、花の種類を比べると選びやすい。",
       "img": "https://shop.r10s.jp/kousuiandco/cabinet/50_2/lav003-050_1.jpg",
       "designImage": "/img/products/catalogue-fallback.svg",
@@ -22418,11 +22425,11 @@
         "date"
       ],
       "priceTier": "mid",
-      "price": "¥5,724",
+      "price": "¥6,206",
       "priceSource": "rakuten",
-      "priceValue": 5724,
+      "priceValue": 6206,
       "priceSize": "100ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "verdict": "ブラックベリーや洋梨からフリージアへつながる構成。花を中心にしたエクラ ドゥ アルページュに対し、果実の要素も選択軸に入れたい人の比較候補。",
       "img": "https://shop.r10s.jp/besba/cabinet/s2/lvn-007.jpg",
       "designImage": "/img/products/catalogue-fallback.svg",
@@ -22522,7 +22529,7 @@
       "priceSource": "rakuten",
       "priceValue": 8930,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "verdict": "ピオニーからローズへ進み、シダーとアンバーグリスにつながる構成。ノマドとは主役の花とベースが違うため、ブランド名だけで選ばず二本を試したい。",
       "img": "https://shop.r10s.jp/per-bestone/cabinet/item05/chl050-001.jpg",
       "designImage": "/img/products/catalogue-fallback.svg",
@@ -22622,7 +22629,7 @@
       "priceSource": "rakuten",
       "priceValue": 9690,
       "priceSize": "50ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "verdict": "ミラベル、フリージア、オークモスという三つの軸を公表する作品。クロエのローズ主体の香りとは、苔を含むベースの方向で比較できる。",
       "img": "https://shop.r10s.jp/per-bestone/cabinet/item05/chl050-019.jpg",
       "designImage": "/img/products/catalogue-fallback.svg",
@@ -22722,7 +22729,7 @@
       "priceSource": "rakuten",
       "priceValue": 16720,
       "priceSize": "30ml",
-      "priceFetchedAt": "2026-12-07",
+      "priceFetchedAt": "2026-12-14",
       "verdict": "ビターオレンジからジュニパーベリーと花々へ、最後はウッディ調へ移る構成。柑橘と花のどちらも比較の入口にできる作品。",
       "img": "https://shop.r10s.jp/kousuiandco/cabinet/30/pen048-030_1.jpg",
       "designImage": "/img/products/catalogue-fallback.svg",
