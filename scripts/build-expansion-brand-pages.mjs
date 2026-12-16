@@ -4,7 +4,9 @@ import { loadFragrances } from '../lib/fragrance-data.mjs';
 import { dominantFamily, familyOgpUrl } from '../lib/ogp-image.mjs';
 const products = loadFragrances();
 const brands = JSON.parse(readFileSync('data/brands.json', 'utf8'));
-const selection = JSON.parse(readFileSync('data/catalogue-expansion-selection-2026-11.json', 'utf8'));
+const selection = ['2026-11', '2026-12'].flatMap(month =>
+  JSON.parse(readFileSync(`data/catalogue-expansion-selection-${month}.json`, 'utf8'))
+);
 const added = products.filter(p => selection.some(s => s.slug === p.slug));
 const slug = name => name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');

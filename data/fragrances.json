@@ -22806,6 +22806,5061 @@
           "type": "product"
         }
       }
+    },
+    {
+      "slug": "azzaro-wanted-edt",
+      "brand": "Azzaro",
+      "name": "ウォンテッド",
+      "gender": "men",
+      "family": "aromatic",
+      "keyNotes": "レモン・グリーンカルダモン・ベチバー",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "scenes": [
+        "daily",
+        "sports"
+      ],
+      "priceTier": "mid",
+      "price": "¥9,975",
+      "priceSource": "rakuten",
+      "priceValue": 9975,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "レモンにグリーンカルダモンとベチバー。柑橘だけでは物足りない日に、スパイスの輪郭を確かめたい一本。",
+      "img": "https://shop.r10s.jp/diogreco/cabinet/07718351/compass1612151289.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/diogreco/azzaro-wantededt-50ml/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fdiogreco%2Fazzaro-wantededt-50ml%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/diogreco/azzaro-wantededt-50ml/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fdiogreco%2Fazzaro-wantededt-50ml%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "4f647d2882f26f46afef484aa11d2da045a43db6233e9f0594994b0f40be14cb"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.azzaro.com/en/fragrances/azzaro-wanted",
+          "publisher": "Azzaro",
+          "title": "Azzaro ウォンテッド — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/diogreco/azzaro-wantededt-50ml/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Azzaro ウォンテッド EDT 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.azzaro.com/en/fragrances/azzaro-wanted",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fdiogreco%2Fazzaro-wantededt-50ml%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "calvin-klein-obsession-for-men-edt",
+      "brand": "Calvin Klein",
+      "name": "オブセッション フォーメン",
+      "gender": "men",
+      "family": "amber",
+      "top": "マンダリン・ベルガモット",
+      "mid": "ラベンダー・ミルラ・セージ・スパイス",
+      "last": "アンバー・ムスク・サンダルウッド・ベチバー・パチョリ",
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "scenes": [
+        "date",
+        "formal"
+      ],
+      "priceTier": "mid",
+      "price": "¥5,588",
+      "priceSource": "rakuten",
+      "priceValue": 5588,
+      "priceSize": "125mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "マンダリンからミルラやスパイス、アンバーへ。柑橘で始まっても、最後は温かい木の香りを楽しみたい人に。",
+      "img": "https://shop.r10s.jp/kousuiandco/cabinet/25/cal021-125_1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 125,
+          "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/cal021-125/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fcal021-125%2F",
+              "volumeMl": 125,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/cal021-125/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fcal021-125%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "ef0c862a23c93b4f7691e1e2434d6cf04f0f4edc3aba67604d8d5ab08e44830f"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.calvinklein.us/en/men/fragrance/fragrance/obsession-eau-de-toilette-for-men/44010007-000.html",
+          "publisher": "Calvin Klein",
+          "title": "Calvin Klein オブセッション フォーメン — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/kousuiandco/cal021-125/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Calvin Klein オブセッション フォーメン EDT 125mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.calvinklein.us/en/men/fragrance/fragrance/obsession-eau-de-toilette-for-men/44010007-000.html",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fcal021-125%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "hermes-bel-ami-edt",
+      "brand": "Hermès",
+      "name": "ベラミ",
+      "gender": "men",
+      "family": "woody",
+      "keyNotes": "パチョリ・レザー・シスタスラブダナム",
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "scenes": [
+        "formal",
+        "date"
+      ],
+      "priceTier": "high",
+      "price": "¥18,480",
+      "priceSource": "rakuten",
+      "priceValue": 18480,
+      "priceSize": "100mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "レザーにパチョリとラブダナムを重ねた構成。革の渋さを軸に、ジャケットに合わせる香りを探すなら。",
+      "img": "https://shop.r10s.jp/kousuimonogatari/cabinet/11/her1411_1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 100,
+          "sourceUrl": "https://item.rakuten.co.jp/kousuimonogatari/her1411/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuimonogatari%2Fher1411%2F",
+              "volumeMl": 100,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/kousuimonogatari/her1411/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuimonogatari%2Fher1411%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "e4e1dfd6e7f6daa7624f16982601d0cdc5deb5f2deef4302cbb34052c4d12511"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.hermes.com/jp/ja/product/オー-ド-トワレ-《ベラミ》-V38274/",
+          "publisher": "Hermès",
+          "title": "Hermès ベラミ — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "JP",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/kousuimonogatari/her1411/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Hermès ベラミ EDT 100mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.hermes.com/jp/ja/product/オー-ド-トワレ-《ベラミ》-V38274/",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuimonogatari%2Fher1411%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "prada-luna-rossa-sport-edt",
+      "brand": "Prada",
+      "name": "ルナロッサ スポーツ",
+      "gender": "men",
+      "family": "aromatic",
+      "keyNotes": "ラベンダー・ジンジャー・ヘイアコード",
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "scenes": [
+        "daily",
+        "sports"
+      ],
+      "priceTier": "mid",
+      "price": "¥9,042",
+      "priceSource": "rakuten",
+      "priceValue": 9042,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "ラベンダーとジンジャーに干し草を思わせる香り。スポーツの名から水のような爽快感を想像するなら、この甘みも試してみて。",
+      "img": "https://shop.r10s.jp/kousuiandco/cabinet/50_2/pra007-050_1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/pra007-050/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fpra007-050%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/pra007-050/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fpra007-050%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "847882b82564a6ca1197740383d16a00bd16f02281ad9d6a462b74af2f519d3a"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://jp.pradabeauty.com/fragrance/men-s-fragrance/luna-rossa-sport-eau-de-toilette/MPL01365.html",
+          "publisher": "Prada",
+          "title": "Prada ルナロッサ スポーツ — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/kousuiandco/pra007-050/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Prada ルナロッサ スポーツ EDT 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://jp.pradabeauty.com/fragrance/men-s-fragrance/luna-rossa-sport-eau-de-toilette/MPL01365.html",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fpra007-050%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "byredo-bal-dafrique-edp",
+      "brand": "Byredo",
+      "name": "バル ダフリック",
+      "gender": "unisex",
+      "family": "woody",
+      "top": "南アフリカ産ブチュ・アフリカンマリーゴールド・ベルガモット・ブラックカラント",
+      "mid": "シクラメン・ジャスミンペタル・バイオレット",
+      "last": "トンカビーンズアブソリュート・シダーウッド・ムスク・ベチバー",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "scenes": [
+        "daily",
+        "date"
+      ],
+      "priceTier": "high",
+      "price": "¥25,300",
+      "priceSource": "rakuten",
+      "priceValue": 25300,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "ベルガモットやマリーゴールドと、シダーやベチバーを結ぶ花々。明るい果実感と木の落ち着きを両方楽しみたい日に。",
+      "img": "https://shop.r10s.jp/mimori/cabinet/point1/7340032875287.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/mimori/7340032875287/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fmimori%2F7340032875287%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/mimori/7340032875287/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fmimori%2F7340032875287%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "c09407720c0eb4c68aa1036c41670c44728b238e39f30c8776a5e6cd1d668cf6"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.byredo.com/ja_jp/p/bal-d-afrique-eau-de-parfum",
+          "publisher": "Byredo",
+          "title": "Byredo バル ダフリック — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/mimori/7340032875287/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Byredo バル ダフリック EDP 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.byredo.com/ja_jp/p/bal-d-afrique-eau-de-parfum",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fmimori%2F7340032875287%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "byredo-black-saffron-edp",
+      "brand": "Byredo",
+      "name": "ブラック サフロン",
+      "gender": "unisex",
+      "family": "amber",
+      "top": "ジュニパーベリー・ポメロ・サフラン",
+      "mid": "ブラックバイオレット・クリスタルローズ・アコードキュイール",
+      "last": "ブロンドウッド・ラズベリー・ベチバー",
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "scenes": [
+        "date",
+        "formal"
+      ],
+      "priceTier": "high",
+      "price": "¥36,278",
+      "priceSource": "rakuten",
+      "priceValue": 36278,
+      "priceSize": "100mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "サフランとレザーの間にのぞくバイオレットとラズベリー。果実の甘酸っぱさを革の香りと組み合わせてみたい人へ。",
+      "img": "https://shop.r10s.jp/wish/cabinet/earth009/zzbrd06_100.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 100,
+          "sourceUrl": "https://item.rakuten.co.jp/wish/10047052/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwish%2F10047052%2F",
+              "volumeMl": 100,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/wish/10047052/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwish%2F10047052%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "17e2b39cf906c4afb951bad072ecb969f37de02ef117869389474c594c143a3f"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.byredo.com/ja_jp/p/black-saffron-eau-de-parfum",
+          "publisher": "Byredo",
+          "title": "Byredo ブラック サフロン — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/wish/10047052/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Byredo ブラック サフロン EDP 100mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.byredo.com/ja_jp/p/black-saffron-eau-de-parfum",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwish%2F10047052%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "diptyque-vetyverio-edp",
+      "brand": "Diptyque",
+      "name": "ヴェチヴェリオ EDP",
+      "gender": "unisex",
+      "family": "woody",
+      "keyNotes": "ハイチ産ベチバー・グレープフルーツ・ローズ",
+      "seasons": [
+        "autumn",
+        "spring"
+      ],
+      "scenes": [
+        "formal",
+        "daily"
+      ],
+      "priceTier": "high",
+      "price": "¥21,500",
+      "priceSource": "rakuten",
+      "priceValue": 21500,
+      "priceSize": "75mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "ベチバーとローズ、グレープフルーツの組み合わせ。トワレと同じ主要素材なので、肌で木の香りがどう残るかを比べたい。",
+      "img": "https://shop.r10s.jp/cosmeparfaite/cabinet/image/3700431425836c1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 75,
+          "sourceUrl": "https://item.rakuten.co.jp/cosmeparfaite/3700431425836/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmeparfaite%2F3700431425836%2F",
+              "volumeMl": 75,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/cosmeparfaite/3700431425836/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmeparfaite%2F3700431425836%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "e5a2a530ab266167a1e29daa161479b3b8d76d08880ff268952b0949e44e1f73"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-parfum-vetyverio-vetyp75cv1",
+          "publisher": "Diptyque",
+          "title": "Diptyque ヴェチヴェリオ EDP — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/cosmeparfaite/3700431425836/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Diptyque ヴェチヴェリオ EDP EDP 75mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-parfum-vetyverio-vetyp75cv1",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmeparfaite%2F3700431425836%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "diptyque-vetyverio-edt",
+      "brand": "Diptyque",
+      "name": "ヴェチヴェリオ EDT",
+      "gender": "unisex",
+      "family": "woody",
+      "keyNotes": "ハイチ産ベチバー・グレープフルーツ・ローズ",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "scenes": [
+        "business",
+        "daily"
+      ],
+      "priceTier": "high",
+      "price": "¥17,844",
+      "priceSource": "rakuten",
+      "priceValue": 17844,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "グレープフルーツのほろ苦さが好みなら、ベチバーやローズとの釣り合いに注目。パルファム版とは濃度違いのトワレ。",
+      "img": "https://shop.r10s.jp/diogreco/cabinet/10408236/compass1707329758.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/diogreco/diptyque-vetyverioeaude-50ml/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fdiogreco%2Fdiptyque-vetyverioeaude-50ml%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/diogreco/diptyque-vetyverioeaude-50ml/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fdiogreco%2Fdiptyque-vetyverioeaude-50ml%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "5f7f4fe082119d73dd575c13ea7d3ad0f69aca11c78bd7d72d44519ab3df8aa3"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-toilette-vetyverio-vety50v2",
+          "publisher": "Diptyque",
+          "title": "Diptyque ヴェチヴェリオ EDT — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/diogreco/diptyque-vetyverioeaude-50ml/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Diptyque ヴェチヴェリオ EDT EDT 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-toilette-vetyverio-vety50v2",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fdiogreco%2Fdiptyque-vetyverioeaude-50ml%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "diptyque-eau-capitale-edp",
+      "brand": "Diptyque",
+      "name": "オー キャピタル",
+      "gender": "unisex",
+      "family": "chypre",
+      "keyNotes": "ローズ・ベルガモット・パチュリ・ピンクペッパー",
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "scenes": [
+        "date",
+        "formal"
+      ],
+      "priceTier": "high",
+      "price": "¥24,900",
+      "priceSource": "rakuten",
+      "priceValue": 24900,
+      "priceSize": "75mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "ローズの甘さにベルガモットとピンクペッパーが重なる。花だけでなくパチョリの土っぽさも楽しみたい人に。",
+      "img": "https://shop.r10s.jp/cosmetch/cabinet/31/0000039220000.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 75,
+          "sourceUrl": "https://item.rakuten.co.jp/cosmetch/3700431442994/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmetch%2F3700431442994%2F",
+              "volumeMl": 75,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/cosmetch/3700431442994/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmetch%2F3700431442994%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "6380aa28ddcf1f58a9e6853945150194ba106019f7b1db595b518bbe5e66a804"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-parfum-eau-capitale-capitap75cv1",
+          "publisher": "Diptyque",
+          "title": "Diptyque オー キャピタル — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/cosmetch/3700431442994/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Diptyque オー キャピタル EDP 75mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-parfum-eau-capitale-capitap75cv1",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmetch%2F3700431442994%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "diptyque-eau-des-sens-edt",
+      "brand": "Diptyque",
+      "name": "オー デ サンス",
+      "gender": "unisex",
+      "family": "citrus",
+      "keyNotes": "オレンジブロッサム・アンジェリカルート・パチュリ・ジュニパーベリー",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "scenes": [
+        "daily",
+        "business"
+      ],
+      "priceTier": "high",
+      "price": "¥18,080",
+      "priceSource": "rakuten",
+      "priceValue": 18080,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "オレンジの果汁よりも花や根を思わせる素材が主役。ジュニパーやアンジェリカの青みが気になる人に。",
+      "img": "https://shop.r10s.jp/gold/cosmediva/20230515_reviewc/3700431411228.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/cosmediva/3700431411228/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmediva%2F3700431411228%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/cosmediva/3700431411228/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmediva%2F3700431411228%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "a2e8748c119982fdab4c80783cf1ed3779978610173318fabb6427e0dadbe988"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-toilette-eau-des-sens-sens100v2",
+          "publisher": "Diptyque",
+          "title": "Diptyque オー デ サンス — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/cosmediva/3700431411228/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Diptyque オー デ サンス EDT 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-toilette-eau-des-sens-sens100v2",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmediva%2F3700431411228%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "diptyque-eau-de-minthe-edp",
+      "brand": "Diptyque",
+      "name": "オー ド ミンテ",
+      "gender": "unisex",
+      "family": "aromatic",
+      "keyNotes": "パチュリ・ゼラニウム・ミント・ローズオキシド",
+      "seasons": [
+        "summer",
+        "spring"
+      ],
+      "scenes": [
+        "daily",
+        "sports"
+      ],
+      "priceTier": "high",
+      "price": "¥26,000",
+      "priceSource": "rakuten",
+      "priceValue": 26000,
+      "priceSize": "75mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "ミントの涼しさにゼラニウムとパチョリを合わせた構成。ハーブの香りに深みも求める日の候補。",
+      "img": "https://shop.r10s.jp/gold/cosmediva/20230515_reviewc/3700431417640.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 75,
+          "sourceUrl": "https://item.rakuten.co.jp/cosmediva/3700431417640/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmediva%2F3700431417640%2F",
+              "volumeMl": 75,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/cosmediva/3700431417640/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmediva%2F3700431417640%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "40b48794f4350ee2de3bdb7a9fcdf3f46997bc5a107378f60c1c7e5f2411a999"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-parfum-eau-de-minthe-mintp75cv2",
+          "publisher": "Diptyque",
+          "title": "Diptyque オー ド ミンテ — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/cosmediva/3700431417640/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Diptyque オー ド ミンテ EDP 75mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-parfum-eau-de-minthe-mintp75cv2",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmediva%2F3700431417640%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "diptyque-eau-de-lierre-edt",
+      "brand": "Diptyque",
+      "name": "オー ド リエル",
+      "gender": "unisex",
+      "family": "aromatic",
+      "keyNotes": "ガルバナム・シクラメン・ローズウッド・ピンクペッパー",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "scenes": [
+        "business",
+        "daily"
+      ],
+      "priceTier": "high",
+      "price": "¥22,320",
+      "priceSource": "rakuten",
+      "priceValue": 22320,
+      "priceSize": "100mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "ガルバナムの葉を思わせる青さとシクラメンの組み合わせ。花束より、緑の多い庭が好きな人へ。",
+      "img": "https://shop.r10s.jp/cosmeparfaite/cabinet/image/3700431442840c1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 100,
+          "sourceUrl": "https://item.rakuten.co.jp/cosmeparfaite/3700431442840/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmeparfaite%2F3700431442840%2F",
+              "volumeMl": 100,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/cosmeparfaite/3700431442840/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmeparfaite%2F3700431442840%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "9985f9f2fa96920110e5a0c16909f8198422236c379e6c12815776f6442c3fb2"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-toilette-eau-de-lierre-lierre100v3",
+          "publisher": "Diptyque",
+          "title": "Diptyque オー ド リエル — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/cosmeparfaite/3700431442840/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Diptyque オー ド リエル EDT 100mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-toilette-eau-de-lierre-lierre100v3",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmeparfaite%2F3700431442840%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "diptyque-eau-moheli-edt",
+      "brand": "Diptyque",
+      "name": "オー モエリ",
+      "gender": "unisex",
+      "family": "floral",
+      "keyNotes": "イランイラン・ピンクペッパー・ジンジャー・ベチバー",
+      "seasons": [
+        "summer",
+        "spring"
+      ],
+      "scenes": [
+        "daily",
+        "date"
+      ],
+      "priceTier": "high",
+      "price": "¥25,300",
+      "priceSource": "rakuten",
+      "priceValue": 25300,
+      "priceSize": "100mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "イランイランにジンジャーとピンクペッパー。甘い花の中にスパイスを感じたい、休日の装いに。",
+      "img": "https://shop.r10s.jp/kousuiandco/cabinet/00/dip010-100_1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 100,
+          "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/dip010-100/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fdip010-100%2F",
+              "volumeMl": 100,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/dip010-100/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fdip010-100%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "703a07f9cea150775fcc2a98676eb3de99b594230ac883416316e6db4d1189b0"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-toilette-eau-moheli-mohe100v2",
+          "publisher": "Diptyque",
+          "title": "Diptyque オー モエリ — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/kousuiandco/dip010-100/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Diptyque オー モエリ EDT 100mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-toilette-eau-moheli-mohe100v2",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fdip010-100%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "diptyque-eau-rose-edt",
+      "brand": "Diptyque",
+      "name": "オー ローズ EDT",
+      "gender": "unisex",
+      "family": "floral",
+      "keyNotes": "ダマスクローズ・センティフォリアローズ・ライチアコード・アンブロクサン",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "scenes": [
+        "daily",
+        "date"
+      ],
+      "priceTier": "high",
+      "price": "¥16,650",
+      "priceSource": "rakuten",
+      "priceValue": 16650,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "２種類のローズにライチを添えたトワレ。果実のみずみずしさを手がかりに、同名のオードパルファムと比べてみて。",
+      "img": "https://shop.r10s.jp/gold/cosmediva/20230515_reviewc/3700431419125.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/cosmediva/3700431419125/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmediva%2F3700431419125%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/cosmediva/3700431419125/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmediva%2F3700431419125%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "292adbc28ce3c0172a0631053f90bf092b5506d8fbbc89b6cc2e3d629541e140"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-toilette-eau-rose-rose50v2",
+          "publisher": "Diptyque",
+          "title": "Diptyque オー ローズ EDT — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/cosmediva/3700431419125/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Diptyque オー ローズ EDT EDT 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-toilette-eau-rose-rose50v2",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmediva%2F3700431419125%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "diptyque-eau-duelle-edp",
+      "brand": "Diptyque",
+      "name": "オーデュエル EDP",
+      "gender": "unisex",
+      "family": "amber",
+      "keyNotes": "バニラ・ピンクペッパー・シプリオル・インセンス",
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "scenes": [
+        "date",
+        "formal"
+      ],
+      "priceTier": "high",
+      "price": "¥26,980",
+      "priceSource": "rakuten",
+      "priceValue": 26980,
+      "priceSize": "75mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "バニラにインセンスを合わせたオードパルファム。お菓子の甘さより、お香のような奥行きが気になる人へ。",
+      "img": "https://shop.r10s.jp/cosmeparfaite/cabinet/image/3700431443182c1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 75,
+          "sourceUrl": "https://item.rakuten.co.jp/cosmeparfaite/3700431407580/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmeparfaite%2F3700431407580%2F",
+              "volumeMl": 75,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/cosmeparfaite/3700431407580/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmeparfaite%2F3700431407580%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "fbd63d16ebcb85197b319356dd7d47a4e8728aa4965d727eed89e945de4b7653"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-parfum-eau-duelle-duellep75cv1",
+          "publisher": "Diptyque",
+          "title": "Diptyque オーデュエル EDP — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/cosmeparfaite/3700431407580/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Diptyque オーデュエル EDP EDP 75mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-parfum-eau-duelle-duellep75cv1",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmeparfaite%2F3700431407580%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "diptyque-eau-duelle-edt",
+      "brand": "Diptyque",
+      "name": "オーデュエル EDT",
+      "gender": "unisex",
+      "family": "amber",
+      "keyNotes": "バニラ・ピンクペッパー・シプリオル・カラムス",
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "scenes": [
+        "daily",
+        "date"
+      ],
+      "priceTier": "high",
+      "price": "¥17,340",
+      "priceSource": "rakuten",
+      "priceValue": 17340,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "バニラとピンクペッパーにカラムスを添えたトワレ。インセンスを挙げるパルファム版との違いを試すならここから。",
+      "img": "https://shop.r10s.jp/gold/cosmediva/20230515_reviewc/3700431405692.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/cosmediva/3700431405692/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmediva%2F3700431405692%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/cosmediva/3700431405692/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmediva%2F3700431405692%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "a93670e9fbe4971f538903c5095ab4cce1fc1e7e019a462d5911727ba5af343d"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-toilette-eau-duelle-duelle100v2",
+          "publisher": "Diptyque",
+          "title": "Diptyque オーデュエル EDT — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/cosmediva/3700431405692/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Diptyque オーデュエル EDT EDT 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-toilette-eau-duelle-duelle100v2",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmediva%2F3700431405692%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "diptyque-ofresia-edt",
+      "brand": "Diptyque",
+      "name": "オフレジア",
+      "gender": "unisex",
+      "family": "floral",
+      "keyNotes": "ホワイトフリージア・カーネーション・グアヤクウッド・ブラックペッパー",
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "scenes": [
+        "business",
+        "daily"
+      ],
+      "priceTier": "high",
+      "price": "¥23,680",
+      "priceSource": "rakuten",
+      "priceValue": 23680,
+      "priceSize": "100mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "白いフリージアとブラックペッパーの対比が選ぶ手がかり。花の香りに少し辛さが欲しい日に。",
+      "img": "https://shop.r10s.jp/cosmeparfaite/cabinet/imag/3700431441690c1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 100,
+          "sourceUrl": "https://item.rakuten.co.jp/cosmeparfaite/3700431441690/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmeparfaite%2F3700431441690%2F",
+              "volumeMl": 100,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/cosmeparfaite/3700431441690/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmeparfaite%2F3700431441690%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "83d9621b9221acc5e593001d94d45df24403dd99bba08d918d26c2afb1ea15ae"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-toilette-ofresia-ofresia100v2",
+          "publisher": "Diptyque",
+          "title": "Diptyque オフレジア — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/cosmeparfaite/3700431441690/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Diptyque オフレジア EDT 100mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-toilette-ofresia-ofresia100v2",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmeparfaite%2F3700431441690%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "diptyque-tempo-edp",
+      "brand": "Diptyque",
+      "name": "テンポ",
+      "gender": "unisex",
+      "family": "woody",
+      "keyNotes": "パチュリ・マテ茶・クラリーセージ・バイオレット",
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "scenes": [
+        "formal",
+        "daily"
+      ],
+      "priceTier": "high",
+      "price": "¥24,800",
+      "priceSource": "rakuten",
+      "priceValue": 24800,
+      "priceSize": "75mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "パチョリにマテ茶やクラリーセージ。木や土を思わせる香りに、お茶の渋みを重ねて楽しみたいなら。",
+      "img": "https://shop.r10s.jp/cosmeparfaite/cabinet/image/3700431425805c1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 75,
+          "sourceUrl": "https://item.rakuten.co.jp/cosmeparfaite/3700431425805/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmeparfaite%2F3700431425805%2F",
+              "volumeMl": 75,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/cosmeparfaite/3700431425805/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmeparfaite%2F3700431425805%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "319b63260b4c8d764d9f6c2249710fa2d6decd93eb075384aaba7c53aa2ff08a"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-parfum-tempo-tempop75cv1",
+          "publisher": "Diptyque",
+          "title": "Diptyque テンポ — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/cosmeparfaite/3700431425805/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Diptyque テンポ EDP 75mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-parfum-tempo-tempop75cv1",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmeparfaite%2F3700431425805%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "diptyque-rose-roche-edp",
+      "brand": "Diptyque",
+      "name": "ローズロッシュ",
+      "gender": "unisex",
+      "family": "floral",
+      "keyNotes": "レモン・センティフォリアローズ・パチュリ",
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "scenes": [
+        "date",
+        "formal"
+      ],
+      "priceTier": "high",
+      "price": "¥46,695",
+      "priceSource": "rakuten",
+      "priceValue": 46695,
+      "priceSize": "100mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "センティフォリアローズをレモンとパチョリで挟む構成。果実の甘さよりも、柑橘の酸味に惹かれる人へ。",
+      "img": "https://shop.r10s.jp/kousuiandco/cabinet/00_3/dip037-100_1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 100,
+          "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/dip037-100/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fdip037-100%2F",
+              "volumeMl": 100,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/dip037-100/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fdip037-100%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "42ecd795a3f08c800662b3970cd73c8d3a49ca9603a26da34e2f5561c8c546fa"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-parfum-rose-roche-roseroc100",
+          "publisher": "Diptyque",
+          "title": "Diptyque ローズロッシュ — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/kousuiandco/dip037-100/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Diptyque ローズロッシュ EDP 100mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-parfum-rose-roche-roseroc100",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fdip037-100%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "diptyque-lombre-dans-leau-edt",
+      "brand": "Diptyque",
+      "name": "ロンブル ダン ロー EDT",
+      "gender": "unisex",
+      "family": "floral",
+      "keyNotes": "ローズ・カシスのつぼみ・プチグレン・カシスの葉",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "scenes": [
+        "daily",
+        "date"
+      ],
+      "priceTier": "high",
+      "price": "¥18,280",
+      "priceSource": "rakuten",
+      "priceValue": 18280,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "カシスの実ではなく、つぼみと葉に注目。青々とした庭の中に咲くバラを思わせるトワレ。",
+      "img": "https://shop.r10s.jp/sunbrand-select/cabinet/item54/diplodaleedt50ml.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/sunbrand-select/diplodaleedt50ml/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsunbrand-select%2Fdiplodaleedt50ml%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/sunbrand-select/diplodaleedt50ml/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsunbrand-select%2Fdiplodaleedt50ml%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "c1a513e96bf0d9a86ded2c11662a49b9a9ad9bf40ed201a321d0651f88dc4e20"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-toilette-lombre-dans-leau-ombre50v3",
+          "publisher": "Diptyque",
+          "title": "Diptyque ロンブル ダン ロー EDT — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/sunbrand-select/diplodaleedt50ml/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Diptyque ロンブル ダン ロー EDT EDT 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-toilette-lombre-dans-leau-ombre50v3",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsunbrand-select%2Fdiplodaleedt50ml%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "diptyque-lombre-dans-leau-edp",
+      "brand": "Diptyque",
+      "name": "ロンブル ダン ロー EDP",
+      "gender": "unisex",
+      "family": "floral",
+      "keyNotes": "ローズ・カシスのつぼみ・プチグレン・カシスの葉",
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "scenes": [
+        "date",
+        "formal"
+      ],
+      "priceTier": "high",
+      "price": "¥26,800",
+      "priceSource": "rakuten",
+      "priceValue": 26800,
+      "priceSize": "75mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "ローズにカシスの葉とプチグレン。トワレと並べて、青みと花のどちらが自分の肌で際立つか試したい一本。",
+      "img": "https://shop.r10s.jp/cosmetch/cabinet/29/0000035744000.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 75,
+          "sourceUrl": "https://item.rakuten.co.jp/cosmetch/3700431425737/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmetch%2F3700431425737%2F",
+              "volumeMl": 75,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/cosmetch/3700431425737/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmetch%2F3700431425737%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "0dffdd99796e1e36d067421857a6f2064ccacd7581ef666ee8e1b2cda1bf3347"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-parfum-lombre-dans-leau-ombrep75cv2",
+          "publisher": "Diptyque",
+          "title": "Diptyque ロンブル ダン ロー EDP — 公式商品情報",
+          "accessedAt": "2026-10-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/cosmetch/3700431425737/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Diptyque ロンブル ダン ロー EDP EDP 75mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-10-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://jp.diptyqueparis.com/ja-jp/products/eau-de-parfum-lombre-dans-leau-ombrep75cv2",
+          "verifiedAt": "2026-10-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmetch%2F3700431425737%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "chanel-coco-mademoiselle-edp",
+      "brand": "Chanel",
+      "name": "ココ マドモアゼル",
+      "gender": "women",
+      "family": "amber",
+      "keyNotes": "オレンジ・ジャスミン・ローズ・パチュリ・ベチバー",
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "scenes": [
+        "date",
+        "formal"
+      ],
+      "priceTier": "high",
+      "price": "¥13,500",
+      "priceSource": "rakuten",
+      "priceValue": 13500,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "オレンジとローズの華やかさに、パチュリとベチバー。花の後に木のニュアンスも楽しみたいときに。",
+      "img": "https://shop.r10s.jp/essence-studio/cabinet/imgrc0132300278.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/essence-studio/026/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fessence-studio%2F026%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/essence-studio/026/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fessence-studio%2F026%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "ca712c03c946a117a7e0349440a78424eb6be48f0afbb6294b6ec5cff147c427"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.chanel.com/jp/fragrance/p/116420/coco-mademoiselle-eau-de-parfum-spray/",
+          "publisher": "Chanel",
+          "title": "Chanel ココ マドモアゼル — 公式商品情報",
+          "accessedAt": "2026-12-16",
+          "sourceType": "official",
+          "market": "JP",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/essence-studio/026/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Chanel ココ マドモアゼル EDP 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.chanel.com/jp/fragrance/p/116420/coco-mademoiselle-eau-de-parfum-spray/",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fessence-studio%2F026%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "dior-hypnotic-poison-edt",
+      "brand": "Dior",
+      "name": "ヒプノティック プワゾン",
+      "gender": "women",
+      "family": "gourmand",
+      "keyNotes": "ビターアーモンド・バニラ",
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "scenes": [
+        "date"
+      ],
+      "priceTier": "high",
+      "price": "¥15,840",
+      "priceSource": "rakuten",
+      "priceValue": 15840,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "バニラにほろ苦いアーモンドを合わせた香り。甘さの中にも香ばしさを見つけたい夜に。",
+      "img": "https://shop.r10s.jp/besba/cabinet/s/cdr-290.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/besba/cdr-290/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbesba%2Fcdr-290%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/besba/cdr-290/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbesba%2Fcdr-290%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "396f55f8e1ed320f4176b878f91800b49e5f7e24006c3732edae22271a6559c2"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.dior.com/en_us/beauty/products/hypnotic-poison-eau-de-toilette-Y0063401.html",
+          "publisher": "Dior",
+          "title": "Dior ヒプノティック プワゾン — 公式商品情報",
+          "accessedAt": "2026-12-04",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/besba/cdr-290/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Dior ヒプノティック プワゾン EDT 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.dior.com/en_us/beauty/products/hypnotic-poison-eau-de-toilette-Y0063401.html",
+          "verifiedAt": "2026-12-04",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbesba%2Fcdr-290%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "dior-diorissimo-edt",
+      "brand": "Dior",
+      "name": "ディオリシモ",
+      "gender": "women",
+      "family": "floral",
+      "keyNotes": "スズラン",
+      "seasons": [
+        "spring"
+      ],
+      "scenes": [
+        "daily",
+        "formal"
+      ],
+      "priceTier": "high",
+      "price": "¥22,000",
+      "priceSource": "rakuten",
+      "priceValue": 22000,
+      "priceSize": "100mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "スズランの香りを中心に選ぶならこの一本。花が何種類も重なるブーケと嗅ぎ比べると、好みをつかみやすい。",
+      "img": "https://shop.r10s.jp/cosmelink/cabinet/cp20241102/3348900314290-1_cp.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 100,
+          "sourceUrl": "https://item.rakuten.co.jp/cosmelink/3348900314290/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmelink%2F3348900314290%2F",
+              "volumeMl": 100,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/cosmelink/3348900314290/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmelink%2F3348900314290%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "c35bc1ece1f99d1d1714e825a24bcaebb6702a00c340a09a93ec9d813695842c"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.dior.com/en_us/beauty/products/diorissimo-Y0000409.html",
+          "publisher": "Dior",
+          "title": "Dior ディオリシモ — 公式商品情報",
+          "accessedAt": "2026-12-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/cosmelink/3348900314290/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Dior ディオリシモ EDT 100mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.dior.com/en_us/beauty/products/diorissimo-Y0000409.html",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmelink%2F3348900314290%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "guerlain-shalimar-millesime-jasmin-edp",
+      "brand": "Guerlain",
+      "name": "シャリマー ミレジム ジャスミン",
+      "gender": "women",
+      "family": "amber",
+      "keyNotes": "ジャスミングランディフローラム・ジャスミンサンバック・バニラ",
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "scenes": [
+        "date",
+        "formal"
+      ],
+      "priceTier": "high",
+      "price": "¥16,940",
+      "priceSource": "rakuten",
+      "priceValue": 16940,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "通常版とは異なるジャスミンが主役の限定作。産地や品種の異なる花と、バニラの重なりを楽しみたい人へ。",
+      "img": "https://shop.r10s.jp/kousuiandco/cabinet/50_3/gue130-050_1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/gue130-050/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fgue130-050%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/gue130-050/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fgue130-050%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "3272af6ea909bdfc0e9ead524ba4c17be4eceaa8f3eafca39b7b23f84bbd5a26"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.guerlain.com/uk/en-uk/p/shalimar-millesime-jasmin-eau-de-parfum-P014864.html",
+          "publisher": "Guerlain",
+          "title": "Guerlain シャリマー ミレジム ジャスミン — 公式商品情報",
+          "accessedAt": "2026-12-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/kousuiandco/gue130-050/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Guerlain シャリマー ミレジム ジャスミン EDP 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.guerlain.com/uk/en-uk/p/shalimar-millesime-jasmin-eau-de-parfum-P014864.html",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fgue130-050%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "gucci-flora-gorgeous-gardenia-edp",
+      "brand": "Gucci",
+      "name": "フローラ ゴージャス ガーデニア",
+      "gender": "women",
+      "family": "floral",
+      "keyNotes": "洋梨の花・ガーデニア・ジャスミン・ブラウンシュガー",
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "scenes": [
+        "date",
+        "daily"
+      ],
+      "priceTier": "high",
+      "price": "¥10,080",
+      "priceSource": "rakuten",
+      "priceValue": 10080,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "白いガーデニアに洋梨の花とブラウンシュガー。グッチのフローラを甘さで選ぶなら最初に試したい。",
+      "img": "https://shop.r10s.jp/premoa/cabinet/pics/1018/3616302022489.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/premoa/3616302022489/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fpremoa%2F3616302022489%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/premoa/3616302022489/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fpremoa%2F3616302022489%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "9c84638d10c9f4e9a4b27ef703e79ec8fb65d0018703a2b43d88f009e73cfd4e"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.gucci.com/us/en/pr/beauty/fragrances/fragrances-for-women/gucci-flora-gorgeous-gardenia-50ml-eau-de-parfum-p-667586999990099",
+          "publisher": "Gucci",
+          "title": "Gucci フローラ ゴージャス ガーデニア — 公式商品情報",
+          "accessedAt": "2026-12-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/premoa/3616302022489/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Gucci フローラ ゴージャス ガーデニア EDP 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.gucci.com/us/en/pr/beauty/fragrances/fragrances-for-women/gucci-flora-gorgeous-gardenia-50ml-eau-de-parfum-p-667586999990099",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fpremoa%2F3616302022489%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "gucci-flora-gorgeous-jasmine-edp",
+      "brand": "Gucci",
+      "name": "フローラ ゴージャス ジャスミン",
+      "gender": "women",
+      "family": "floral",
+      "keyNotes": "ジャスミンサンバック",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "scenes": [
+        "daily",
+        "formal"
+      ],
+      "priceTier": "high",
+      "price": "¥10,180",
+      "priceSource": "rakuten",
+      "priceValue": 10180,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "フローラの中でもジャスミンに焦点を当てた一本。白い花そのものの香りを軸に選びたい人へ。",
+      "img": "https://shop.r10s.jp/blanc-lapin/cabinet/item/guc/guc1w0000111.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/blanc-lapin/guc1w0000111/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fblanc-lapin%2Fguc1w0000111%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/blanc-lapin/guc1w0000111/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fblanc-lapin%2Fguc1w0000111%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "a074783bf4a75c95fb367be44b94d9fd9d2c42477d391258ee504e99cc87f504"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.gucci.com/jp/ja/pr/beauty/fragrances/womens-fragrances/gucci-flora/gucci-flora-gorgeous-jasmine-100ml-eau-de-parfum-p-701224999990099",
+          "publisher": "Gucci",
+          "title": "Gucci フローラ ゴージャス ジャスミン — 公式商品情報",
+          "accessedAt": "2026-12-04",
+          "sourceType": "official",
+          "market": "JP",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/blanc-lapin/guc1w0000111/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Gucci フローラ ゴージャス ジャスミン EDP 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.gucci.com/jp/ja/pr/beauty/fragrances/womens-fragrances/gucci-flora/gucci-flora-gorgeous-jasmine-100ml-eau-de-parfum-p-701224999990099",
+          "verifiedAt": "2026-12-04",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fblanc-lapin%2Fguc1w0000111%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "gucci-flora-gorgeous-magnolia-edp",
+      "brand": "Gucci",
+      "name": "フローラ ゴージャス マグノリア",
+      "gender": "women",
+      "family": "floral",
+      "keyNotes": "マグノリア・デューベリー・パチョリ",
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "scenes": [
+        "date",
+        "daily"
+      ],
+      "priceTier": "high",
+      "price": "¥10,750",
+      "priceSource": "rakuten",
+      "priceValue": 10750,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "マグノリアにデューベリーとパチョリ。フローラの中で花とベリーの甘酸っぱさを一緒に楽しむなら。",
+      "img": "https://shop.r10s.jp/blanc-lapin/cabinet/item/guc/guc1w0000115.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/blanc-lapin/guc1w0000115/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fblanc-lapin%2Fguc1w0000115%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/blanc-lapin/guc1w0000115/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fblanc-lapin%2Fguc1w0000115%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "8bcab8693bb6df8f84b7c99c1c4f16a721be7d07d730625e5868942c63ea17cf"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.gucci.com/jp/ja/pr/beauty/fragrances/womens-fragrances/gucci-flora/gucci-flora-gorgeous-magnolia-100ml-eau-de-parfum-p-757363999990099",
+          "publisher": "Gucci",
+          "title": "Gucci フローラ ゴージャス マグノリア — 公式商品情報",
+          "accessedAt": "2026-12-04",
+          "sourceType": "official",
+          "market": "JP",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/blanc-lapin/guc1w0000115/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Gucci フローラ ゴージャス マグノリア EDP 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.gucci.com/jp/ja/pr/beauty/fragrances/womens-fragrances/gucci-flora/gucci-flora-gorgeous-magnolia-100ml-eau-de-parfum-p-757363999990099",
+          "verifiedAt": "2026-12-04",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fblanc-lapin%2Fguc1w0000115%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "marc-jacobs-perfect-edp",
+      "brand": "Marc Jacobs",
+      "name": "パーフェクト",
+      "gender": "women",
+      "family": "floral",
+      "top": "ルバーブ・スイセン",
+      "mid": "アーモンドミルク",
+      "last": "シダーウッド・カシュメラン",
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "scenes": [
+        "daily",
+        "date"
+      ],
+      "priceTier": "mid",
+      "price": "¥8,998",
+      "priceSource": "rakuten",
+      "priceValue": 8998,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "ルバーブの酸味とアーモンドミルクのまろやかさが対照的。ミルキーな花の香りを試す入口に。",
+      "img": "https://shop.r10s.jp/kousuimonogatari/cabinet/41/maj1441_1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/kousuimonogatari/maj1441/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuimonogatari%2Fmaj1441%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/kousuimonogatari/maj1441/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuimonogatari%2Fmaj1441%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "34a3920116ebfffecc7acf0c940642c2de0c296a5c539686038e5287d7e50bfa"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.marcjacobs.com/us-en/perfect-eau-de-parfum-50-ml/3614227086029.html",
+          "publisher": "Marc Jacobs",
+          "title": "Marc Jacobs パーフェクト — 公式商品情報",
+          "accessedAt": "2026-12-04",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/kousuimonogatari/maj1441/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Marc Jacobs パーフェクト EDP 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.marcjacobs.com/us-en/perfect-eau-de-parfum-50-ml/3614227086029.html",
+          "verifiedAt": "2026-12-04",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuimonogatari%2Fmaj1441%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "versace-bright-crystal-edt",
+      "brand": "Versace",
+      "name": "ブライト クリスタル",
+      "gender": "women",
+      "family": "fruity",
+      "keyNotes": "ユズ・アイスアコード・ザクロ",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "scenes": [
+        "daily",
+        "date"
+      ],
+      "priceTier": "mid",
+      "price": "¥8,000",
+      "priceSource": "rakuten",
+      "priceValue": 8000,
+      "priceSize": "30mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "ユズとザクロに氷を思わせるアクセント。果実の香りに涼しさを求める日の候補。",
+      "img": "https://shop.r10s.jp/parfums-world/cabinet/mem_item/07524840/imgrc0117774108.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 30,
+          "sourceUrl": "https://item.rakuten.co.jp/parfums-world/10002044/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fparfums-world%2F10002044%2F",
+              "volumeMl": 30,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/parfums-world/10002044/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fparfums-world%2F10002044%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "4abb29cce1b2f40a88f25bf4123d89d3c66453b823ebee6b702cbf9dfde8ec8d"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.versace.com/us/en/women/accessories/fragrances-body-care/bright-crystal/SET_Fragrances_BrightCrystal.html",
+          "publisher": "Versace",
+          "title": "Versace ブライト クリスタル — 公式商品情報",
+          "accessedAt": "2026-12-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/parfums-world/10002044/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Versace ブライト クリスタル EDT 30mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.versace.com/us/en/women/accessories/fragrances-body-care/bright-crystal/SET_Fragrances_BrightCrystal.html",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fparfums-world%2F10002044%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "versace-yellow-diamond-edt",
+      "brand": "Versace",
+      "name": "イエロー ダイアモンド",
+      "gender": "women",
+      "family": "citrus",
+      "keyNotes": "シトロン・洋梨のソルベ・ネロリ・ベルガモット",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "scenes": [
+        "daily",
+        "business"
+      ],
+      "priceTier": "mid",
+      "price": "¥8,767",
+      "priceSource": "rakuten",
+      "priceValue": 8767,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "洋梨のソルベにシトロンとネロリ。レモンだけでは少し酸っぱく感じる人に試してほしい組み合わせ。",
+      "img": "https://shop.r10s.jp/wish/cabinet/earth010/vr039_050.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/wish/10027192/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwish%2F10027192%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/wish/10027192/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwish%2F10027192%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "35da5ea47333edec38c954de72b0dd65bcbca048ebb065ccd590ae5823df1cff"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.versace.com/us/en/women/accessories/fragrances-body-care/yellow-diamond/yellow-diamond-edt-50-ml-yellow/R520030-R050MLS_RNUL.html",
+          "publisher": "Versace",
+          "title": "Versace イエロー ダイアモンド — 公式商品情報",
+          "accessedAt": "2026-12-04",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/wish/10027192/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Versace イエロー ダイアモンド EDT 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.versace.com/us/en/women/accessories/fragrances-body-care/yellow-diamond/yellow-diamond-edt-50-ml-yellow/R520030-R050MLS_RNUL.html",
+          "verifiedAt": "2026-12-04",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwish%2F10027192%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "calvin-klein-eternity-edp",
+      "brand": "Calvin Klein",
+      "name": "エタニティ",
+      "gender": "women",
+      "family": "floral",
+      "top": "フリージア・マンダリン・セージ",
+      "mid": "スズラン・白ユリ・マリーゴールド・スイセン",
+      "last": "パチョリ・サンダルウッド・アンバー",
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "scenes": [
+        "business",
+        "formal"
+      ],
+      "priceTier": "petit",
+      "price": "¥3,168",
+      "priceSource": "rakuten",
+      "priceValue": 3168,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "フリージアからスズランやユリへと続く花の流れが中心。サンダルウッドやアンバーの余韻まで比べたい。",
+      "img": "https://shop.r10s.jp/kousuimonogatari/cabinet/86/571686_1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/kousuimonogatari/571686/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuimonogatari%2F571686%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/kousuimonogatari/571686/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuimonogatari%2F571686%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "65deadf91e51088e2010e7bbad9fbbb3cda1642b32a5ed03a331ebb32f5cafca"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.calvinklein.us/en/women/fragrance/fragrance/eternity-eau-de-parfum-for-women/3616304072499.html",
+          "publisher": "Calvin Klein",
+          "title": "Calvin Klein エタニティ — 公式商品情報",
+          "accessedAt": "2026-12-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/kousuimonogatari/571686/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Calvin Klein エタニティ EDP 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.calvinklein.us/en/women/fragrance/fragrance/eternity-eau-de-parfum-for-women/3616304072499.html",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuimonogatari%2F571686%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "calvin-klein-ck-be-edt",
+      "brand": "Calvin Klein",
+      "name": "シーケービー",
+      "gender": "unisex",
+      "family": "musk",
+      "keyNotes": "シトラス・ハーバルウッディ・トニックムスク",
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "scenes": [
+        "daily",
+        "business"
+      ],
+      "priceTier": "petit",
+      "price": "¥2,112",
+      "priceSource": "rakuten",
+      "priceValue": 2112,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "シトラスからハーブや木を経てムスクへ。すっきりした始まりと、柔らかな甘さの両方が欲しい日に。",
+      "img": "https://shop.r10s.jp/kousuiandco/cabinet/50_2/cal002-050_1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/cal002-050/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fcal002-050%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/cal002-050/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fcal002-050%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "063128d9f7aa87b07a256c1f7ac8367602cecce55cb0056a7c424f0973d6291e"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://japan.calvinklein.com/shop/item/LX000074",
+          "publisher": "Calvin Klein",
+          "title": "Calvin Klein シーケービー — 公式商品情報",
+          "accessedAt": "2026-12-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/kousuiandco/cal002-050/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Calvin Klein シーケービー EDT 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://japan.calvinklein.com/shop/item/LX000074",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fcal002-050%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "narciso-rodriguez-for-her-pure-musc-edp",
+      "brand": "Narciso Rodriguez",
+      "name": "フォーハー ピュア ムスク",
+      "gender": "women",
+      "family": "musk",
+      "keyNotes": "オレンジブロッサム・ジャスミン・ムスク・カシュメラン",
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "scenes": [
+        "business",
+        "daily"
+      ],
+      "priceTier": "high",
+      "price": "¥10,318",
+      "priceSource": "rakuten",
+      "priceValue": 10318,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "ムスクを中心に、ジャスミンやオレンジの花を合わせた構成。白い花の香りを柔らかく楽しみたい人へ。",
+      "img": "https://shop.r10s.jp/kousuiandco/cabinet/50/nar005-050_1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/nar005-050/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fnar005-050%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/nar005-050/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fnar005-050%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "06bd7df32428864e92a5d5391737670f39c6dd9ddbc397c365c0838f40def690"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.narcisorodriguezparfums.com/en/narciso-rodriguez-for-her-pure-musc/for-her-PURE-MUSC.html",
+          "publisher": "Narciso Rodriguez",
+          "title": "Narciso Rodriguez フォーハー ピュア ムスク — 公式商品情報",
+          "accessedAt": "2026-12-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/kousuiandco/nar005-050/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Narciso Rodriguez フォーハー ピュア ムスク EDP 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.narcisorodriguezparfums.com/en/narciso-rodriguez-for-her-pure-musc/for-her-PURE-MUSC.html",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fnar005-050%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "hugo-boss-femme-edp",
+      "brand": "Hugo Boss",
+      "name": "フェム",
+      "gender": "women",
+      "family": "floral",
+      "keyNotes": "カシス・タンジェリン・ステファノティス・ローズ・ユリ",
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "scenes": [
+        "daily",
+        "date"
+      ],
+      "priceTier": "petit",
+      "price": "¥4,330",
+      "priceSource": "rakuten",
+      "priceValue": 4330,
+      "priceSize": "30mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "カシスとタンジェリンにローズやユリを重ねる。果実と花のどちらかに絞れないときの試香候補。",
+      "img": "https://shop.r10s.jp/per-bestone/cabinet/hb/hb030-012.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 30,
+          "sourceUrl": "https://item.rakuten.co.jp/per-bestone/hb030-012/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fper-bestone%2Fhb030-012%2F",
+              "volumeMl": 30,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/per-bestone/hb030-012/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fper-bestone%2Fhb030-012%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "2d56025a120bf5d7860cd02f3018744ea6ad951e2e12c3f827847db155a13f5a"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.hugoboss.com/femme-by-boss-eau-de-parfum-30ml/hbeu58000080_999.html",
+          "publisher": "Hugo Boss",
+          "title": "Hugo Boss フェム — 公式商品情報",
+          "accessedAt": "2026-12-04",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/per-bestone/hb030-012/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Hugo Boss フェム EDP 30mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.hugoboss.com/femme-by-boss-eau-de-parfum-30ml/hbeu58000080_999.html",
+          "verifiedAt": "2026-12-04",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fper-bestone%2Fhb030-012%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "giorgio-armani-acqua-di-gioia-edp",
+      "brand": "Giorgio Armani",
+      "name": "アクア ディ ジョイア",
+      "gender": "women",
+      "family": "aquatic",
+      "keyNotes": "プリモフィオーレレモン・ジャスミン・シダーウッド",
+      "seasons": [
+        "summer",
+        "spring"
+      ],
+      "scenes": [
+        "daily",
+        "business"
+      ],
+      "priceTier": "mid",
+      "price": "¥7,238",
+      "priceSource": "rakuten",
+      "priceValue": 7238,
+      "priceSize": "30mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "レモンと水を思わせるジャスミンをシダーが支える。海の塩気より、清涼感のある花を選びたいなら。",
+      "img": "https://shop.r10s.jp/kousuimonogatari/cabinet/01a/arm1111_sale_1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 30,
+          "sourceUrl": "https://item.rakuten.co.jp/kousuimonogatari/arm1111_sale/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuimonogatari%2Farm1111_sale%2F",
+              "volumeMl": 30,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/kousuimonogatari/arm1111_sale/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuimonogatari%2Farm1111_sale%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "04281523ef9e2ec7580da069165d43b8f753d68a6607925db19a58279d7fbd29"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.giorgioarmanibeauty-usa.com/fragrances/womens-perfume/acqua-di-gioia/acqua-di-gioia-eau-de-parfum/A378.html",
+          "publisher": "Giorgio Armani",
+          "title": "Giorgio Armani アクア ディ ジョイア — 公式商品情報",
+          "accessedAt": "2026-12-04",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/kousuimonogatari/arm1111_sale/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Giorgio Armani アクア ディ ジョイア EDP 30mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.giorgioarmanibeauty-usa.com/fragrances/womens-perfume/acqua-di-gioia/acqua-di-gioia-eau-de-parfum/A378.html",
+          "verifiedAt": "2026-12-04",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuimonogatari%2Farm1111_sale%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "issey-miyake-leau-dissey-edt",
+      "brand": "ISSEY MIYAKE",
+      "name": "ロードゥ イッセイ",
+      "gender": "women",
+      "family": "aquatic",
+      "keyNotes": "ロータス・ローズ",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "scenes": [
+        "daily",
+        "formal"
+      ],
+      "priceTier": "mid",
+      "price": "¥5,400",
+      "priceSource": "rakuten",
+      "priceValue": 5400,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "ロータスとローズで水辺の花を描くトワレ。柑橘とは違う種類のみずみずしさを探す人に。",
+      "img": "https://shop.r10s.jp/blanc-lapin/cabinet/item/imy/imy1w0000003.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/blanc-lapin/imy1w0000003/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fblanc-lapin%2Fimy1w0000003%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/blanc-lapin/imy1w0000003/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fblanc-lapin%2Fimy1w0000003%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "2fa5ec0d34487ff8eb7489811b23cb1dcd549f2e48e923adbf8201ede4bd6d60"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.isseymiyakeparfums.com/en/issey-miyake-l-eau-d-issey-eau-de-toilette-EI_EDT.html",
+          "publisher": "ISSEY MIYAKE",
+          "title": "ISSEY MIYAKE ロードゥ イッセイ — 公式商品情報",
+          "accessedAt": "2026-12-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/blanc-lapin/imy1w0000003/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "ISSEY MIYAKE ロードゥ イッセイ EDT 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.isseymiyakeparfums.com/en/issey-miyake-l-eau-d-issey-eau-de-toilette-EI_EDT.html",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fblanc-lapin%2Fimy1w0000003%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "loewe-001-woman-edp",
+      "brand": "Loewe",
+      "name": "001 ウーマン",
+      "gender": "women",
+      "family": "musk",
+      "keyNotes": "ジャスミン・リネン・ムスク",
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "scenes": [
+        "daily",
+        "business"
+      ],
+      "priceTier": "high",
+      "price": "¥14,440",
+      "priceSource": "rakuten",
+      "priceValue": 14440,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "ジャスミンとムスクをつなぐリネンの香り。花の甘さより、洗い立ての布を思わせる質感に惹かれるなら。",
+      "img": "https://shop.r10s.jp/tokitomecosme/cabinet/main-11/8426017063074-1a.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/tokitomecosme/8426017063074-1/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Ftokitomecosme%2F8426017063074-1%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/tokitomecosme/8426017063074-1/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Ftokitomecosme%2F8426017063074-1%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "c1d6f988aa5a8df5bee560bf78b7738817ce51c5ca7d5472d1146b6206518826"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.perfumesloewe.com/int/en_PR/gifts/choose-your-fragrance/loewe-001-woman-eau-de-parfum-100ml-LW63098.html",
+          "publisher": "Loewe",
+          "title": "Loewe 001 ウーマン — 公式商品情報",
+          "accessedAt": "2026-12-04",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/tokitomecosme/8426017063074-1/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Loewe 001 ウーマン EDP 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.perfumesloewe.com/int/en_PR/gifts/choose-your-fragrance/loewe-001-woman-eau-de-parfum-100ml-LW63098.html",
+          "verifiedAt": "2026-12-04",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Ftokitomecosme%2F8426017063074-1%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "davidoff-cool-water-woman-edt",
+      "brand": "Davidoff",
+      "name": "クールウォーター ウーマン",
+      "gender": "women",
+      "family": "aquatic",
+      "keyNotes": "スイカ・パイナップル・スズラン",
+      "seasons": [
+        "summer"
+      ],
+      "scenes": [
+        "daily",
+        "sports"
+      ],
+      "priceTier": "petit",
+      "price": "¥2,310",
+      "priceSource": "rakuten",
+      "priceValue": 2310,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "スイカとパイナップル、スズランの組み合わせ。水のような涼しさに果実の甘みも欲しい夏の候補。",
+      "img": "https://shop.r10s.jp/kousuiandco/cabinet/50_2/dav001-050_1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/page-dav001-050/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fpage-dav001-050%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/page-dav001-050/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fpage-dav001-050%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "bcca7c43bb305e09f78309566cf7b8ec8734aa51470c3e7b96cb0fabd9a48a48"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.zinodavidoff.com/fragrances/cool-water-woman-eau-de-toilette-50-ml",
+          "publisher": "Davidoff",
+          "title": "Davidoff クールウォーター ウーマン — 公式商品情報",
+          "accessedAt": "2026-12-04",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/kousuiandco/page-dav001-050/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Davidoff クールウォーター ウーマン EDT 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.zinodavidoff.com/fragrances/cool-water-woman-eau-de-toilette-50-ml",
+          "verifiedAt": "2026-12-04",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fpage-dav001-050%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "bvlgari-omnia-crystalline-edt",
+      "brand": "Bvlgari",
+      "name": "オムニア クリスタリン",
+      "gender": "women",
+      "family": "aquatic",
+      "keyNotes": "梨・竹・バルサウッド・ムスク",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "scenes": [
+        "daily",
+        "business"
+      ],
+      "priceTier": "high",
+      "price": "¥13,460",
+      "priceSource": "rakuten",
+      "priceValue": 13460,
+      "priceSize": "100mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "梨と竹の涼しげな組み合わせに、バルサウッドやムスク。甘さよりもみずみずしさでオムニアを選ぶ人に。",
+      "img": "https://shop.r10s.jp/osharecafe/cabinet/ranking_top2/rank_10000504.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 100,
+          "sourceUrl": "https://item.rakuten.co.jp/osharecafe/10000504/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fosharecafe%2F10000504%2F",
+              "volumeMl": 100,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/osharecafe/10000504/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fosharecafe%2F10000504%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "ff70839bb6d566c403bbbcaa86b04fe71e812410112ac5b5aac0a351f711014a"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.bulgari.com/en-int/fragrances/omnia/42056.html",
+          "publisher": "Bvlgari",
+          "title": "Bvlgari オムニア クリスタリン — 公式商品情報",
+          "accessedAt": "2026-12-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/osharecafe/10000504/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Bvlgari オムニア クリスタリン EDT 100mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.bulgari.com/en-int/fragrances/omnia/42056.html",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fosharecafe%2F10000504%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "bvlgari-omnia-amethyste-edt",
+      "brand": "Bvlgari",
+      "name": "オムニア アメシスト",
+      "gender": "women",
+      "family": "floral",
+      "keyNotes": "アイリス・ローズ・ヘリオトロープ",
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "scenes": [
+        "formal",
+        "daily"
+      ],
+      "priceTier": "high",
+      "price": "¥11,088",
+      "priceSource": "rakuten",
+      "priceValue": 11088,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "アイリスの粉っぽさとローズに、ヘリオトロープの甘さ。クリスタリンと迷ったら花の質感を比べて。",
+      "img": "https://shop.r10s.jp/kousuiandco/cabinet/50_3/bvl012-050_1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/bvl012-050/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fbvl012-050%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/bvl012-050/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fbvl012-050%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "e46374a679d23b79cbfde0ee1729c36aaa7890dbf30dc7d1c3435ba364867c19"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.bulgari.com/en-us/product/42548",
+          "publisher": "Bvlgari",
+          "title": "Bvlgari オムニア アメシスト — 公式商品情報",
+          "accessedAt": "2026-12-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/kousuiandco/bvl012-050/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Bvlgari オムニア アメシスト EDT 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.bulgari.com/en-us/product/42548",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Fbvl012-050%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "le-labo-rose-31-edp",
+      "brand": "Le Labo",
+      "name": "ローズ 31",
+      "gender": "unisex",
+      "family": "woody",
+      "keyNotes": "センティフォリアローズ・クミン・オリバナム・シダー・アンバー",
+      "seasons": [
+        "autumn",
+        "spring"
+      ],
+      "scenes": [
+        "daily",
+        "formal"
+      ],
+      "priceTier": "high",
+      "price": "¥34,571",
+      "priceSource": "rakuten",
+      "priceValue": 34571,
+      "priceSize": "100mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "ローズにクミンとシダーを重ねた構成。甘い花束とは違う、スパイスの効いたバラを楽しみたい人に。",
+      "img": "https://shop.r10s.jp/besba/cabinet/s21/lel-001.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 100,
+          "sourceUrl": "https://item.rakuten.co.jp/besba/lel-001/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbesba%2Flel-001%2F",
+              "volumeMl": 100,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/besba/lel-001/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbesba%2Flel-001%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "8c7feb490d23b05560aa4e7f332ea9cb5b0ede2bf994befb8ec0ae6ac72cc699"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.lelabofragrances.jp/products/rose-31_143",
+          "publisher": "Le Labo",
+          "title": "Le Labo ローズ 31 — 公式商品情報",
+          "accessedAt": "2026-12-16",
+          "sourceType": "official",
+          "market": "JP",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/besba/lel-001/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Le Labo ローズ 31 EDP 100mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.lelabofragrances.jp/products/rose-31_143",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbesba%2Flel-001%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "tom-ford-lost-cherry-edp",
+      "brand": "Tom Ford",
+      "name": "ロスト チェリー",
+      "gender": "unisex",
+      "family": "gourmand",
+      "keyNotes": "ブラックチェリー・ビターアーモンド・チェリーリキュール・ローズ",
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "scenes": [
+        "date"
+      ],
+      "priceTier": "high",
+      "price": "¥42,438",
+      "priceSource": "rakuten",
+      "priceValue": 42438,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "ブラックチェリーにビターアーモンドとローズ。果実そのものより、洋酒漬けのチェリーが好きな人に。",
+      "img": "https://shop.r10s.jp/kousuiandco/cabinet/50/tof022-050_1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/tof022-050/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Ftof022-050%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/kousuiandco/tof022-050/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Ftof022-050%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "9c3241f91215ab89bfa2fc2fb117f6c1ff786f143187e05bf9eb389e55027564"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.tomfordbeauty.com/products/lost-cherry-eau-de-parfum",
+          "publisher": "Tom Ford",
+          "title": "Tom Ford ロスト チェリー — 公式商品情報",
+          "accessedAt": "2026-12-04",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/kousuiandco/tof022-050/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Tom Ford ロスト チェリー EDP 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.tomfordbeauty.com/products/lost-cherry-eau-de-parfum",
+          "verifiedAt": "2026-12-04",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuiandco%2Ftof022-050%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "tom-ford-bitter-peach-edp",
+      "brand": "Tom Ford",
+      "name": "ビター ピーチ",
+      "gender": "unisex",
+      "family": "fruity",
+      "keyNotes": "ペッシュドヴィーニュ・ブラッドオレンジ",
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "scenes": [
+        "date"
+      ],
+      "priceTier": "high",
+      "price": "¥42,350",
+      "priceSource": "rakuten",
+      "priceValue": 42350,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "ピーチにブラッドオレンジを添えた組み合わせ。チェリーの洋酒感より桃の濃い甘さに惹かれるなら。",
+      "img": "https://shop.r10s.jp/wish/cabinet/earth009/zzto046_050.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/wish/10051449/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwish%2F10051449%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/wish/10051449/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwish%2F10051449%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "67218f1de3bdfe7eb813901c38e7cf2e5e6a36b18cde59f0d0bd820b501270a8"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.tomfordbeauty.com/products/bitter-peach-eau-de-parfum",
+          "publisher": "Tom Ford",
+          "title": "Tom Ford ビター ピーチ — 公式商品情報",
+          "accessedAt": "2026-12-04",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/wish/10051449/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Tom Ford ビター ピーチ EDP 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.tomfordbeauty.com/products/bitter-peach-eau-de-parfum",
+          "verifiedAt": "2026-12-04",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwish%2F10051449%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "montblanc-legend-spirit-edt",
+      "brand": "Montblanc",
+      "name": "レジェンド スピリット",
+      "gender": "men",
+      "family": "aromatic",
+      "top": "ピンクペッパー・グレープフルーツ・ベルガモット",
+      "mid": "ラベンダー・カルダモン・アクアティックアコード",
+      "last": "ホワイトウッド・オークモス・ホワイトムスク",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "scenes": [
+        "business",
+        "sports"
+      ],
+      "priceTier": "mid",
+      "price": "¥6,820",
+      "priceSource": "rakuten",
+      "priceValue": 6820,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "グレープフルーツから水を思わせる香り、白い木とムスクへ。運動後の着替えにも合わせたい構成。",
+      "img": "https://shop.r10s.jp/wish/cabinet/earth005/zzmon20_050.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/wish/10043066/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwish%2F10043066%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/wish/10043066/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwish%2F10043066%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "20fce3e7156919dd2965bca92ba9b90d64c001cc7e533d7e9ed046c6479d9116"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.montblanc.com/en-us/legend-spirit-eau-de-toilette-100-ml-MB115364VG.html",
+          "publisher": "Montblanc",
+          "title": "Montblanc レジェンド スピリット — 公式商品情報",
+          "accessedAt": "2026-12-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/wish/10043066/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Montblanc レジェンド スピリット EDT 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.montblanc.com/en-us/legend-spirit-eau-de-toilette-100-ml-MB115364VG.html",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwish%2F10043066%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "prada-paradoxe-edp",
+      "brand": "Prada",
+      "name": "パラドックス",
+      "gender": "women",
+      "family": "amber",
+      "keyNotes": "ネロリのつぼみ・アンバー・ムスク",
+      "seasons": [
+        "autumn",
+        "spring"
+      ],
+      "scenes": [
+        "date",
+        "daily"
+      ],
+      "priceTier": "high",
+      "price": "¥14,480",
+      "priceSource": "rakuten",
+      "priceValue": 14480,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "ネロリのつぼみにアンバーとムスク。白い花の爽やかさと温かみのどちらも譲れない人へ。",
+      "img": "https://shop.r10s.jp/sunbrand-select/cabinet/item57/pdparadoxesedp50.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/sunbrand-select/pdparadoxesedp50/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsunbrand-select%2Fpdparadoxesedp50%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/sunbrand-select/pdparadoxesedp50/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsunbrand-select%2Fpdparadoxesedp50%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "6e6c98a2a5473cd93b3089c7eee43fe162167ef933855a3dcced76fef3747a14"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.prada-beauty.com/fragrance/paradoxe/paradoxe-eau-de-parfum/MPL01610.html",
+          "publisher": "Prada",
+          "title": "Prada パラドックス — 公式商品情報",
+          "accessedAt": "2026-12-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/sunbrand-select/pdparadoxesedp50/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Prada パラドックス EDP 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.prada-beauty.com/fragrance/paradoxe/paradoxe-eau-de-parfum/MPL01610.html",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsunbrand-select%2Fpdparadoxesedp50%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "ysl-mon-paris-edp",
+      "brand": "YSL",
+      "name": "モン パリ",
+      "gender": "women",
+      "family": "chypre",
+      "keyNotes": "レッドベリー・ダチュラ・パチョリ",
+      "seasons": [
+        "autumn",
+        "spring"
+      ],
+      "scenes": [
+        "date"
+      ],
+      "priceTier": "high",
+      "price": "¥13,630",
+      "priceSource": "rakuten",
+      "priceValue": 13630,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "ベリーとダチュラの花をパチョリと組み合わせた香り。甘い果実に陰影が欲しい日の候補。",
+      "img": "https://shop.r10s.jp/cosmetch/cabinet/26/0000030279000.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/cosmetch/3614270561658/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmetch%2F3614270561658%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/cosmetch/3614270561658/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmetch%2F3614270561658%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "55d1b67267da0f562a024b7ad33a1a8c578429ab47883b043e7f1f5f64674a96"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.yslbeautyus.com/fragrance/womens-fragrances/mon-paris/mon-paris-eau-de-parfum/4150YSL.html",
+          "publisher": "YSL",
+          "title": "YSL モン パリ — 公式商品情報",
+          "accessedAt": "2026-12-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/cosmetch/3614270561658/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "YSL モン パリ EDP 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.yslbeautyus.com/fragrance/womens-fragrances/mon-paris/mon-paris-eau-de-parfum/4150YSL.html",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmetch%2F3614270561658%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "ralph-lauren-polo-sport-edt",
+      "brand": "Ralph Lauren",
+      "name": "ポロ スポーツ",
+      "gender": "men",
+      "family": "aromatic",
+      "keyNotes": "レモン・ミント・ラベンダー・オークモス",
+      "seasons": [
+        "summer",
+        "spring"
+      ],
+      "scenes": [
+        "sports",
+        "daily"
+      ],
+      "priceTier": "mid",
+      "price": "¥5,136",
+      "priceSource": "rakuten",
+      "priceValue": 5136,
+      "priceSize": "75mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "レモンとミントにラベンダー、オークモス。涼しげなハーブが好きなら、海の香りと比べてみて。",
+      "img": "https://shop.r10s.jp/osharecafe/cabinet/product/fr_images2/ral-6005590.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 75,
+          "sourceUrl": "https://item.rakuten.co.jp/osharecafe/10008123/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fosharecafe%2F10008123%2F",
+              "volumeMl": 75,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/osharecafe/10008123/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fosharecafe%2F10008123%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "75597b4f08b0ec3640e5450439ee4b0448746d4872b4f379e5c280f1e57ad3b0"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.ralphlaurenfragrances.com/en_US/men/polo-sport/polo-sport-eau-de-toilette/RLFE022.html",
+          "publisher": "Ralph Lauren",
+          "title": "Ralph Lauren ポロ スポーツ — 公式商品情報",
+          "accessedAt": "2026-12-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/osharecafe/10008123/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Ralph Lauren ポロ スポーツ EDT 75mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.ralphlaurenfragrances.com/en_US/men/polo-sport/polo-sport-eau-de-toilette/RLFE022.html",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fosharecafe%2F10008123%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "dolce-gabbana-light-blue-women-edt",
+      "brand": "Dolce&Gabbana",
+      "name": "ライトブルー（レディース）",
+      "gender": "women",
+      "family": "citrus",
+      "keyNotes": "シチリア産レモン・シダーウッド",
+      "seasons": [
+        "summer",
+        "spring"
+      ],
+      "scenes": [
+        "daily",
+        "sports"
+      ],
+      "priceTier": "mid",
+      "price": "¥5,800",
+      "priceSource": "rakuten",
+      "priceValue": 5800,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "シチリア産レモンの酸味とシダーウッドを手がかりに。軽快な柑橘と木の組み合わせを探すなら。",
+      "img": "https://shop.r10s.jp/blanc-lapin/cabinet/item/dag/dag1w0000098.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/blanc-lapin/dag1w0000098/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fblanc-lapin%2Fdag1w0000098%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/blanc-lapin/dag1w0000098/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fblanc-lapin%2Fdag1w0000098%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "002e79441a69b80b6aeb07cdadc1ca3cbff6d5800952f394ec1ce33e8f02483e"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.dolcegabbana.com/en-us/beauty/perfumes-for-her/light-blue/light-blue-eau-de-toilette---VT01JMVT0009V000.html",
+          "publisher": "Dolce&Gabbana",
+          "title": "Dolce&Gabbana ライトブルー（レディース） — 公式商品情報",
+          "accessedAt": "2026-12-16",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/blanc-lapin/dag1w0000098/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Dolce&Gabbana ライトブルー（レディース） EDT 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.dolcegabbana.com/en-us/beauty/perfumes-for-her/light-blue/light-blue-eau-de-toilette---VT01JMVT0009V000.html",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fblanc-lapin%2Fdag1w0000098%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "hermes-un-jardin-sur-le-nil-edt",
+      "brand": "Hermès",
+      "name": "ナイルの庭",
+      "gender": "unisex",
+      "family": "fruity",
+      "keyNotes": "グリーンマンゴー・ロータス・シカモア",
+      "seasons": [
+        "summer",
+        "spring"
+      ],
+      "scenes": [
+        "daily",
+        "business"
+      ],
+      "priceTier": "high",
+      "price": "¥12,100",
+      "priceSource": "rakuten",
+      "priceValue": 12100,
+      "priceSize": "50mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "熟した果実の甘さより、グリーンマンゴーの青さを楽しむ庭。ロータスとシカモアの組み合わせにも注目。",
+      "img": "https://shop.r10s.jp/wish/cabinet/earth010/he012_050_1.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Toilette",
+        "label": "オードトワレ"
+      },
+      "sizes": [
+        {
+          "volumeMl": 50,
+          "sourceUrl": "https://item.rakuten.co.jp/wish/635687/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwish%2F635687%2F",
+              "volumeMl": 50,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/wish/635687/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwish%2F635687%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "3e3776c89907b959736541350c025135e9cb3ad6527ce1793cc9500583b56215"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.hermes.com/jp/ja/product/%E3%82%AA%E3%83%BC%E3%83%89%E3%83%88%E3%83%AF%E3%83%AC-%E3%80%8A%E3%83%8A%E3%82%A4%E3%83%AB%E3%81%AE%E5%BA%AD%E3%80%8B-V20397/",
+          "publisher": "Hermès",
+          "title": "Hermès ナイルの庭 — 公式商品情報",
+          "accessedAt": "2026-12-04",
+          "sourceType": "official",
+          "market": "JP",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/wish/635687/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Hermès ナイルの庭 EDT 50mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.hermes.com/jp/ja/product/%E3%82%AA%E3%83%BC%E3%83%89%E3%83%88%E3%83%AF%E3%83%AC-%E3%80%8A%E3%83%8A%E3%82%A4%E3%83%AB%E3%81%AE%E5%BA%AD%E3%80%8B-V20397/",
+          "verifiedAt": "2026-12-04",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwish%2F635687%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
+    },
+    {
+      "slug": "viktor-rolf-flowerbomb-edp",
+      "brand": "Viktor&Rolf",
+      "name": "フラワーボム",
+      "gender": "women",
+      "family": "floral",
+      "keyNotes": "ジャスミン・ローズのつぼみ",
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "scenes": [
+        "date",
+        "formal"
+      ],
+      "priceTier": "high",
+      "price": "¥18,563",
+      "priceSource": "rakuten",
+      "priceValue": 18563,
+      "priceSize": "100mL",
+      "priceFetchedAt": "2026-12-16",
+      "priceIsFrom": false,
+      "verdict": "ジャスミンとバラのつぼみが織りなすブーケ。ひとつの花より、花束の華やかさを装いに添えたい日へ。",
+      "img": "https://shop.r10s.jp/besba/cabinet/s6/vir-007.jpg",
+      "designImage": "/img/products/catalogue-fallback.svg",
+      "concentration": {
+        "value": "Eau de Parfum",
+        "label": "オードパルファム"
+      },
+      "sizes": [
+        {
+          "volumeMl": 100,
+          "sourceUrl": "https://item.rakuten.co.jp/besba/vir-007/",
+          "purchaseLinks": {
+            "rakuten": {
+              "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbesba%2Fvir-007%2F",
+              "volumeMl": 100,
+              "verifiedAt": "2026-12-16",
+              "sourceUrl": "https://item.rakuten.co.jp/besba/vir-007/",
+              "selectionRequired": false,
+              "generatedHtml": "<a href=\"//af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbesba%2Fvir-007%2F\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\" attributionsrc>楽天市場で価格を見る</a><img src=\"//i.moshimo.com/af/i/impression?a_id=5718841&p_id=54&pc_id=54&pl_id=616\" width=\"1\" height=\"1\" style=\"border:none;\" alt=\"\" loading=\"lazy\">",
+              "generatedHtmlSha256": "01f0654b8aa94c4aa603db99ed1ad33017da183d01fe1f5f406f050a0b84bb63"
+            }
+          }
+        }
+      ],
+      "recommendedFor": [],
+      "notRecommendedFor": [],
+      "cautions": [],
+      "profile": {
+        "method": "editorial-v1",
+        "lightToRich": null,
+        "freshToSweet": null,
+        "subtleToBold": null,
+        "dailyToDistinctive": null,
+        "youthfulToMature": null
+      },
+      "sources": [
+        {
+          "url": "https://www.viktor-rolf.com/collections/fragrances/products/flowerbomb-eau-de-parfum-100ml",
+          "publisher": "Viktor&Rolf",
+          "title": "Viktor&Rolf フラワーボム — 公式商品情報",
+          "accessedAt": "2026-12-04",
+          "sourceType": "official",
+          "market": "GLOBAL",
+          "supports": [
+            "notes",
+            "concentration"
+          ]
+        },
+        {
+          "url": "https://item.rakuten.co.jp/besba/vir-007/",
+          "publisher": "楽天市場 掲載販売店",
+          "title": "Viktor&Rolf フラワーボム EDP 100mL（販売ページ）",
+          "accessedAt": "2026-12-16",
+          "sourceType": "major-retailer",
+          "market": "JP",
+          "supports": [
+            "sizes",
+            "price"
+          ]
+        }
+      ],
+      "verifiedAt": "2026-12-04",
+      "updatedAt": "2026-12-16",
+      "purchaseLinks": {
+        "official": {
+          "url": "https://www.viktor-rolf.com/collections/fragrances/products/flowerbomb-eau-de-parfum-100ml",
+          "verifiedAt": "2026-12-04",
+          "type": "product"
+        },
+        "amazon": null,
+        "rakuten": {
+          "url": "https://af.moshimo.com/af/c/click?a_id=5718841&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbesba%2Fvir-007%2F",
+          "verifiedAt": "2026-12-16",
+          "type": "product"
+        }
+      }
     }
   ]
 }
