@@ -1,4 +1,5 @@
 import { existsSync, readFileSync } from "node:fs";
+import { validMapLink } from "./scripts/audit/check-stores.mjs";
 import { englishBrands, englishProducts } from "./lib/i18n.mjs";
 import { brandIds, cities, stores, storesForBrand, storesForCity } from "./lib/store-data.mjs";
 
@@ -19,6 +20,10 @@ assert(storesForCity("tokyo").length === 27, `Tokyo store count changed: ${store
 assert(storesForCity("osaka").length >= 15 && storesForCity("osaka").length <= 25, `Osaka store count must be 15–25: ${storesForCity("osaka").length}`);
 assert(stores.length === 68, `Total store count changed: ${stores.length}`);
 assert(new Set(stores.map((store) => store.id)).size === stores.length, "Store IDs are not unique");
+
+for (const invalid of ["", "https://www.google.com/maps/place/?q=place_id:bad", "https://www.google.com/maps/search/?api=1&query=", "https://maps.google.com/?daddr=95,139", "https://goo.gl/maps/", "https://example.com/maps/?q=Tokyo"]) {
+  assert(!validMapLink(invalid), "Unexpected map URL accepted: " + invalid);
+}
 assert(duplicates(stores.map((store) => store.googleMapsUrl)).length === 0, "Google Maps URLs are duplicated");
 const normalize = (value) => String(value || "").normalize("NFKC").toLowerCase().replace(/[^a-z0-9ぁ-んァ-ン一-龠]/g, "");
 assert(duplicates(stores.map((store) => normalize(store.nameEn))).length === 0, "Normalized English store names are duplicated");
@@ -29,7 +34,7 @@ for (const store of stores) {
     assert(Boolean(store[field]), `Store ${store.id || "(missing id)"} is missing ${field}`);
   }
   assert(validUrl(store.officialUrl), `Invalid official URL: ${store.id}`);
-  assert(validUrl(store.googleMapsUrl), `Invalid Google Maps URL: ${store.id}`);
+  assert(validUrl(store.googleMapsUrl) && validMapLink(store.googleMapsUrl), `Invalid Google Maps URL: ${store.id}`);
   assert(Boolean(cities[store.city]), `Unknown city: ${store.id}`);
   assert([null, true, false].includes(store.englishSupport), `Invalid English support state: ${store.id}`);
   assert([null, true, false].includes(store.taxFree), `Invalid tax-free state: ${store.id}`);

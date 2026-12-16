@@ -69,8 +69,25 @@ function decodePlaceId(placeId) {
   };
 }
 
-function placeIdOf(url) {
-  return String(url || "").match(/place_id:([A-Za-z0-9_-]+)/)?.[1] || null;
+// 店舗公式ページに掲載された検索・経路リンクは place_id を持たない。
+export function validMapLink(value) {
+  let url;
+  try { url = new URL(value); } catch { return false; }
+  const { origin, pathname, searchParams } = url;
+  if (url.username || url.password) return false;
+  if (origin === "https://www.google.com") {
+    if (pathname === "/maps/place/") {
+      const id = searchParams.get("q")?.match(/^place_id:([A-Za-z0-9_-]+)$/)?.[1];
+      return Boolean(id && decodePlaceId(id));
+    }
+    return pathname === "/maps/search/" && searchParams.get("api") === "1" && !!searchParams.get("query")?.trim();
+  }
+  if (origin === "https://maps.google.co.jp" && pathname === "/maps") return !!searchParams.get("q")?.trim();
+  if (origin === "https://maps.google.com" && pathname === "/") {
+    const coords = searchParams.get("daddr")?.split(",");
+    return coords?.length === 2 && coords.every((c, i) => /^-?\d+(\.\d+)?$/.test(c.trim()) && Math.abs(Number(c)) <= (i ? 180 : 90));
+  }
+  return origin === "https://goo.gl" && /^\/maps\/[A-Za-z0-9_-]+$/.test(pathname);
 }
 
 export async function checkStores({ stores, log = () => {} }) {
@@ -110,19 +127,15 @@ export async function checkStores({ stores, log = () => {} }) {
     });
   }
 
-  // D2 Google Maps の place_id（形式のみ。ネットワークは使わない）
-  const mapBad = stores.filter((store) => {
-    const placeId = placeIdOf(store.googleMapsUrl);
-    return !store.googleMapsUrl.startsWith("https://www.google.com/maps/")
-      || !placeId || !decodePlaceId(placeId);
-  });
-  log(`  D2 place_idの形式 ${stores.length - mapBad.length}/${stores.length} OK（実在確認は Places API が必要なため未実施）`);
-  summary.push({ code: "D2", label: "place_id（形式のみ検査。リンク先の実在は目視確認が必要）", total: stores.length, ng: mapBad.length });
+  // D2 はリンク形式のみを検査し、店舗の実在や短縮URLの到達は保証しない。
+  const mapBad = stores.filter(store => !validMapLink(store.googleMapsUrl));
+  log(`  D2 地図URLの形式 ${stores.length - mapBad.length}/${stores.length} OK（到達先は未確認）`);
+  summary.push({ code: "D2", label: "Google Maps（形式のみ。到達先は目視確認が必要）", total: stores.length, ng: mapBad.length });
   for (const store of mapBad) {
     add("high", "D2", "Google Maps のリンクが想定の形式ではありません", {
       店舗: `${store.nameJa}（${store.city}）`,
       url: store.googleMapsUrl,
-      判断: "https://www.google.com/maps/place/?q=place_id:<ID> の形で、復号できる place_id を入れてください。",
+      判断: "公式案内と照合し、地図ID・検索語・経路の座標・短縮リンクの形式と実際の遷移先を確認してください。",
     });
   }
 

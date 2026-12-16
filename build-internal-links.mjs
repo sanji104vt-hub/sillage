@@ -6,6 +6,7 @@
 
 import { readFileSync, writeFileSync, readdirSync } from "node:fs";
 
+import { renderDirectory } from "./fragrance-directory.mjs";
 const SITE = "https://sillage.asutelu.com";
 const INDEX = "public/index.html";
 const HOME_SCRIPT = "public/assets/home.js";
@@ -115,27 +116,22 @@ function buildFamilyItems() {
     return { fam: f, items };
   }).filter((g) => g.items.length > 0);
 
-  const groupsHTML = groups.map((g) => {
-    const links = g.items.map((p) =>
-      `<a class="fi-item" href="/items/${p.slug}">` +
-      `<span class="fi-brand">${escape(p.brand)}</span>` +
-      `<span class="fi-name">${escape(p.name)}</span>` +
-      `</a>`
+  writeFileSync("public/fragrances.html", renderDirectory(groups, html, escape));
+  const groupsHTML = groups.map(({fam,items}) => {
+    const links = items.map(p =>
+      `<a href="/items/${p.slug}">${escape(p.brand)} ／ ${escape(p.name)}</a>`
     ).join("");
-    return `<div class="fi-group">
-      <div class="fi-head">
-        <span class="fi-color" style="background:${g.fam.color}" aria-hidden="true"></span>
-        <h3 class="fi-title">${escape(g.fam.ja)} <span class="fi-en">${escape(g.fam.en)}</span></h3>
-      </div>
-      <div class="fi-links">${links}</div>
-    </div>`;
+    return `<details class="fi-group"><summary>
+      <span class="fi-color" style="background:${fam.color}" aria-hidden="true"></span>
+      ${escape(fam.ja)}（${items.length}件）</summary>
+      <div class="fi-links">${links}</div></details>`;
   }).join("");
 
   return `<section class="family-items-section" id="family-items" aria-label="香調から探す代表作">
   <div class="section-head">
     <p class="kick">— by family ／ 10 systems</p>
     <h2>香調から代表作を探す</h2>
-    <p class="section-copy">香りの系統ごとに、掲載香水を発売年の新しい順に並べています。詳細ページへ直接遷移できます。</p>
+    <p class="section-copy">香調を開くと、発売年の新しい順に香水を確認できます。<a class="catalogue-link" href="/fragrances.html">全商品を一覧で見る →</a></p>
   </div>
   <div class="family-items-grid">${groupsHTML}</div>
 </section>`;
@@ -307,18 +303,12 @@ ${CSS_START}
 .brand-tile .bt-name{font-family:"Shippori Mincho",serif;font-weight:500;font-size:15px;color:#f0eeea;line-height:1.35}
 .brand-tile .bt-count{font-family:"Bodoni Moda",serif;font-size:11px;color:#8c8c92;letter-spacing:1.5px}
 .brand-tile .bt-dot{position:absolute;top:14px;right:14px;width:8px;height:8px;border-radius:50%}
-.family-items-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:22px}
-.fi-group{background:#141517;border:1px solid #2c2d31;border-radius:6px;padding:18px 18px 8px}
-.fi-head{display:flex;align-items:center;gap:10px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid #2c2d31}
-.fi-color{width:10px;height:10px;border-radius:50%}
-.fi-title{font-family:"Shippori Mincho",serif;font-weight:600;font-size:16px;color:#f0eeea;margin:0}
-.fi-en{font-family:"Bodoni Moda",serif;font-style:italic;font-size:11px;letter-spacing:2px;color:#8c8c92;margin-left:8px}
-.fi-links{display:flex;flex-direction:column}
-.fi-item{display:flex;flex-direction:column;padding:9px 0;border-bottom:1px solid #1d1e21;color:#cfcdca;text-decoration:none}
-.fi-item:last-child{border-bottom:none}
-.fi-item:hover{color:#fff}
-.fi-brand{font-family:"Bodoni Moda",serif;font-size:10.5px;letter-spacing:1.5px;color:#9a9a9f;text-transform:uppercase}
-.fi-name{font-family:"Shippori Mincho",serif;font-weight:500;font-size:14px;margin-top:2px}
+.family-items-grid{display:grid;align-items:start;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px;margin-top:22px}
+.fi-group{background:#141517;border:1px solid #2c2d31;padding:0 16px}
+.fi-group summary{cursor:pointer;font:16px "Shippori Mincho",serif;color:#f0eeea;padding:16px 0}
+.fi-color{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 8px}
+.fi-links a{display:block;padding:12px 0;border-top:1px solid #292a2f;color:#cfcdca;text-decoration:none;font-size:14px;overflow-wrap:anywhere}
+.fi-links a:hover{color:#fff}
 .column-index-section{max-width:1240px;margin:56px auto 0;padding:0 clamp(16px,4vw,48px) 24px}
 .column-index-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px;margin-top:22px}
 .ci-item{display:flex;align-items:center;min-height:44px;padding:10px 14px;border:1px solid #2c2d31;border-radius:6px;background:#141517;color:#cfcdca;text-decoration:none;font-size:13.5px;line-height:1.5;transition:border-color .15s,color .15s}
@@ -327,7 +317,7 @@ ${CSS_START}
   .brand-index-grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
   .brand-tile{min-height:70px;padding:12px 14px}
   .brand-tile .bt-name{font-size:14px}
-  .fi-item{padding:12px 0;min-height:44px}
+  .fi-links a{min-height:44px}
   .column-index-grid{grid-template-columns:1fr}
 }
 ${CSS_END}

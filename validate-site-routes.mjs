@@ -21,6 +21,7 @@ for (const item of fragrances) {
   if (!existsSync(`public/items/${item.slug}.html`)) errors.push(`Missing item page: ${item.slug}`);
 }
 await expect("/", 200);
+await expect("/fragrances.html", 200);
 await expect(`/items/${fragrances[0].slug}`, 200);
 await expect("/items/does-not-exist", 404);
 await expect(`/items/${fragrances[0].slug}.html`, 301, `/items/${fragrances[0].slug}`);
@@ -67,7 +68,7 @@ const sitemap = readFileSync("public/sitemap.xml", "utf8");
 for (const item of fragrances) if (!sitemap.includes(`https://sillage.asutelu.com/items/${item.slug}`)) errors.push(`Sitemap item missing: ${item.slug}`);
 const top = readFileSync("public/index.html", "utf8");
 const homeScript = readFileSync("public/assets/home.js", "utf8");
-if (!top.includes('<script defer src="/assets/home.js"></script>')) errors.push("Top application asset missing");
+if (!/<script defer src="\/assets\/home\.js\?v=[a-f0-9]{12}"><\/script>/.test(top)) errors.push("Top application asset missing");
 if (!existsSync("public/data/fragrances.json")) errors.push("Generated fragrance JSON missing");
 if (!existsSync("public/data/brands.json")) errors.push("Generated brand JSON missing");
 
@@ -108,7 +109,7 @@ if (existsSync("public/data/home-data.js")) {
     }
   }
 }
-if (!top.includes('<script defer src="/data/home-data.js"></script>')) errors.push("home-data.js must load with defer before home.js");
+if (!/<script defer src="\/data\/home-data\.js\?v=[a-f0-9]{12}"><\/script>/.test(top)) errors.push("home-data.js must load with defer before home.js");
 if (!homeScript.includes("window.SILLAGE_FRAGRANCES")) errors.push("home.js does not read synchronous fragrance data");
 if (!homeScript.includes("window.SILLAGE_BRANDS")) errors.push("home.js does not read synchronous brand data");
 

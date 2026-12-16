@@ -12,6 +12,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 
 import { createHash } from "node:crypto";
 import { checkRakuten } from "./check-rakuten.mjs";
 import { checkAssets } from "./check-assets.mjs";
+import { checkStores } from "./check-stores.mjs";
 import { checkInternal } from "./check-internal.mjs";
 import { buildReport, weekLabel, fileIssue } from "./report.mjs";
 
@@ -56,6 +57,8 @@ const dataHashBefore = sha(DATA);
 const document = JSON.parse(readFileSync(DATA, "utf8"));
 const products = LIMIT ? document.fragrances.slice(0, LIMIT) : document.fragrances;
 const brands = JSON.parse(readFileSync("data/brands.json", "utf8"));
+const { stores } = JSON.parse(readFileSync("data/stores.json", "utf8"));
+if (!Array.isArray(stores) || !stores.length) throw new Error("店舗データを読み込めません");
 const brandSlugs = readdirSync("public")
   .filter((f) => /^brand-.+\.html$/.test(f))
   .map((f) => f.replace(/^brand-|\.html$/g, ""));

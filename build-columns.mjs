@@ -306,6 +306,40 @@ const allArticles = [
 
 const esc = (s="") => String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
 
+// 記事末の比較用。記事本文の引用元や取り上げた商品とは区別する。
+const comparisonLinks = {
+  "aesop-vs-diptyque": ["diptyque-tempo-edp"],
+  "business-fragrance": ["montblanc-legend-spirit-edt"],
+  "bvlgari-vs-versace": ["bvlgari-omnia-crystalline-edt"],
+  "chanel-vs-dior": ["chanel-coco-mademoiselle-edp"],
+  "hermes-vs-acquadiparma": ["hermes-un-jardin-sur-le-nil-edt"],
+  "lelabo-vs-jomalone": ["le-labo-rose-31-edp"],
+  "margiela-vs-byredo": ["byredo-bal-dafrique-edp"],
+  "tomford-vs-creed": ["tom-ford-lost-cherry-edp", "tom-ford-bitter-peach-edp"],
+  "concentration-guide": ["diptyque-vetyverio-edp", "diptyque-vetyverio-edt"],
+  "blotter-vs-skin": ["diptyque-eau-duelle-edp", "diptyque-eau-duelle-edt"],
+  "perfume-store-comparison": ["diptyque-lombre-dans-leau-edt", "diptyque-lombre-dans-leau-edp"],
+  "notes-pyramid": ["byredo-black-saffron-edp", "marc-jacobs-perfect-edp"],
+  "summer-perfume-strong": ["davidoff-cool-water-woman-edt", "dolce-gabbana-light-blue-women-edt"],
+  "season-scene-map": ["ralph-lauren-polo-sport-edt"],
+  "office-perfume-amount": ["diptyque-eau-de-lierre-edt", "narciso-rodriguez-for-her-pure-musc-edp"],
+  "first-fragrance": ["calvin-klein-ck-be-edt"],
+  "age-and-perfume": ["hermes-bel-ami-edt", "dior-diorissimo-edt"],
+  "scents-women-prefer": ["azzaro-wanted-edt", "prada-luna-rossa-sport-edt"],
+  "does-mote-fragrance-exist": ["calvin-klein-obsession-for-men-edt", "diptyque-eau-de-minthe-edp"],
+  "fragrance-moments": ["diptyque-eau-capitale-edp", "ysl-mon-paris-edp"],
+  "how-to-test-perfume": ["gucci-flora-gorgeous-gardenia-edp", "gucci-flora-gorgeous-jasmine-edp"],
+  "perfume-gift-guide": ["diptyque-eau-rose-edt", "versace-bright-crystal-edt"],
+  "perfume-gift-mistakes": ["guerlain-shalimar-millesime-jasmin-edp", "gucci-flora-gorgeous-magnolia-edp"],
+  "how-to-wear-for-good-impression": ["diptyque-eau-des-sens-edt", "loewe-001-woman-edp"],
+  "how-to-wear": ["hugo-boss-femme-edp", "issey-miyake-leau-dissey-edt"],
+  "how-many-sprays": ["dior-hypnotic-poison-edt", "prada-paradoxe-edp"],
+  "where-to-apply-perfume": ["giorgio-armani-acqua-di-gioia-edp", "viktor-rolf-flowerbomb-edp"],
+  "perfume-bottle-size": ["versace-yellow-diamond-edt", "bvlgari-omnia-amethyste-edt"],
+  "make-perfume-last-longer": ["diptyque-eau-moheli-edt", "diptyque-ofresia-edt"],
+  "why-cant-smell-own-perfume": ["diptyque-rose-roche-edp", "calvin-klein-eternity-edp"],
+};
+
 function itemInfo(slug) {
   const html = readFileSync(join("public", "items", `${slug}.html`), "utf8");
   const data = FRAGRANCE_BY_SLUG.get(slug);
@@ -404,6 +438,12 @@ function renderTable(table) {
 function renderArticle(article, all) {
   const canonical = `${SITE}/columns/${article.slug}`;
   const items = article.featured.map(itemInfo);
+  const comparisons = (comparisonLinks[article.slug] || [])
+    .filter(slug => !article.featured.includes(slug))
+    .map(slug => FRAGRANCE_BY_SLUG.get(slug));
+  const extraLinks = comparisons.map(p =>
+    `<a href="/items/${p.slug}">${esc(p.brand)} ／ ${esc(p.name)}の香りを見る →</a>`
+  ).join("");
   const category = COLUMN_CATEGORIES[article.category];
   const sources = articleSources(article, items);
   const publishedAt = article.publishedAt || PUBLISHED;
@@ -445,7 +485,7 @@ function renderArticle(article, all) {
 <section class="faq"><h2>よくある質問</h2>${article.faq.map(x=>`<details><summary>${esc(x.q)}</summary><p>${esc(x.a)}</p></details>`).join("")}</section>
 <nav class="browse" aria-label="香調・シーン別の商品一覧"><h2>香調・シーンから香水を探す</h2><div class="browse-links"><a href="/#fragrance-wheel">香調ホイールから香水を絞り込む</a><a href="/#find-fragrances">シーン・季節の条件から香水を絞り込む</a></div></nav>
 <section class="related"><h2>登場・関連ブランド</h2><div class="chips">${article.brands.map(x=>`<a href="${x.href}">${esc(x.name)}</a>`).join("")}</div></section>
-<section class="featured"><h2>関連する香水を詳しく見る</h2>${items.map(x=>`<a href="/items/${x.slug}">${esc(x.name)}の香りを見る →</a>`).join("")}</section>
+<section class="featured"><h2>関連する香水を詳しく見る</h2>${items.map(x=>`<a href="/items/${x.slug}">${esc(x.name)}の香りを見る →</a>`).join("")}${extraLinks}</section>
 <section class="related-columns"><h2>次に読む</h2><ul class="related-list">${others.map(x=>`<li><a href="/columns/${x.slug}">${esc(x.title)}</a>${x.relatedCategory?`<span class="cat-badge">${esc(x.relatedCategory)}</span>`:""}</li>`).join("")}</ul></section>
 <section class="column-cta"><p class="cta-lead">読んで、実際に選ぶ。</p><div class="cta-grid"><a class="cta-card" href="/#diagnosis"><span class="cta-icon">◇</span><span class="cta-title">診断で見つける</span><span class="cta-desc">6問で自分に合うブランドを診断</span></a><a class="cta-card" href="/#find-fragrances"><span class="cta-icon">○</span><span class="cta-title">香調から探す</span><span class="cta-desc">系統色で${FRAGRANCES.length}本の香水を比較</span></a><a class="cta-card" href="/#brand-index"><span class="cta-icon">△</span><span class="cta-title">ブランドで探す</span><span class="cta-desc">${BRAND_COUNT}ブランドの掲載一覧</span></a></div></section>
 <section class="sources"><h2>情報源と編集区分</h2>${sourceHtml?`<ul class="source-list">${sourceHtml}</ul>`:""}<p class="editorial-note">商品名・濃度・ノート等は掲載商品の公式情報を優先し、使う量・場面・選び方はSillage編集部の判断として区別して記載しています。製品の表示と各施設のルールを優先してください。</p></section>

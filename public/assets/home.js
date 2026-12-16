@@ -278,11 +278,7 @@ function card(p){
     </div>
   </article>`;
 }
-/* ---------- 並び替え ----------
-   カードのHTMLは作り直さず、CSS の order だけで並べ替える。
-   innerHTML を触ると hybrid photo の onerror が再発火して楽天CDN画像を
-   取り直すことになるため、並び順の切り替えでは DOM を再生成しない。
-   カードに data 属性は足せないので、中の /items/{slug} リンクから対応付ける。 */
+/* 並び替えと追加表示。既に作ったカードは画像も含めて再利用する。 */
 const escapeAttr=s=>String(s??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 // 「Hermès」を「Hermes」として比較する。数字始まり(4711)は先頭へ。
 function brandSortKey(name){
@@ -311,62 +307,42 @@ function sortForDisplay(list){
   }
   return keyed.map(x=>x.p);
 }
-// 区切り見出しは両モードぶんまとめて出しておき、表示は applyOrder() の hidden で切り替える。
-// どちらのモードも整列後はグループが必ず連続するので、見出しは一度ずつで済む。
-function dividersHTML(list){
-  const html=[];
-  const famCount={},brandCount={};
-  for(const p of list){
-    famCount[p.family]=(famCount[p.family]||0)+1;
-    brandCount[p.brand]=(brandCount[p.brand]||0)+1;
-  }
-  // 香調：FAMILIES の定義順で出す
-  for(const f of FAMILIES){
-    if(!famCount[f.key])continue;
-    const en=f.en.charAt(0)+f.en.slice(1).toLowerCase();
-    html.push(`<h3 class="grid-divider" data-mode="family" data-group="${escapeAttr(f.key)}" hidden><span class="gd-ja">${escapeAttr(f.ja)}</span><span class="gd-en">${escapeAttr(en)}</span><span class="gd-n">${countLabel(famCount[f.key])}</span></h3>`);
-  }
-  // ブランド：出現順のまま（表示順は order で決まるので並びは問わない）
-  for(const brand of Object.keys(brandCount)){
-    html.push(`<h3 class="grid-divider" data-mode="brand" data-group="${escapeAttr(brand)}" hidden><span class="gd-ja">${escapeAttr(brand)}</span><span class="gd-n">${countLabel(brandCount[brand])}</span></h3>`);
-  }
-  return html.join("");
-}
-const countLabel=n=>n+(n===1?" item":" items");
-// 現在の sortMode に合わせて order を振り直し、該当カードが無い見出しを隠す。
-function applyOrder(){
-  const grid=document.getElementById("grid");
-  if(!grid)return;
-  const bySlug=new Map(PERFUMES.map(p=>[p.slug,p]));
-  const pairs=[...grid.querySelectorAll(".card")].map(el=>{
-    const href=el.querySelector('a[href^="/items/"]')?.getAttribute("href")||"";
-    return {el,p:bySlug.get(href.slice("/items/".length))};
-  }).filter(x=>x.p);
-  if(!pairs.length)return;
-
-  const elBySlug=new Map(pairs.map(x=>[x.p.slug,x.el]));
-  const ordered=sortForDisplay(pairs.map(x=>x.p));
-  const dividers=new Map([...grid.querySelectorAll(".grid-divider")]
-    .map(el=>[el.dataset.mode+":"+el.dataset.group,el]));
-  dividers.forEach(el=>{el.hidden=true;});
-
-  let index=0,lastGroup=null;
-  for(const p of ordered){
-    // 整列後はグループが必ず連続するので、切り替わり目でだけ見出しを出せばよい
-    const key=sortMode==="brand"?p.brand:p.family;
-    if(key!==lastGroup){
-      const divider=dividers.get(sortMode+":"+key);
-      if(divider){divider.hidden=false;divider.style.order=String(index++);}
-      lastGroup=key;
+const PAGE_SIZE=24;
+function displayCards(list,grid){
+  const more=document.getElementById("moreFragrances");
+  const existing=new Map([...grid.querySelectorAll(".card")].map(el=>[el.dataset.itemSlug,el]));
+  const ordered=sortForDisplay(list);
+  const groups=new Map();
+  for(const p of ordered)groups.set(p[sortMode],(groups.get(p[sortMode])||0)+1);
+  grid.replaceChildren();
+  let cursor=0;
+  function appendPage(focus){
+    const start=cursor;
+    let first;
+    while(cursor<Math.min(start+PAGE_SIZE,ordered.length)){
+      const p=ordered[cursor],key=p[sortMode];
+      if(cursor===0||ordered[cursor-1][sortMode]!==key){
+        const f=sortMode==="family"?FAM[key]:null;
+        grid.insertAdjacentHTML("beforeend",`<h3 class="grid-divider"><span class="gd-ja">${escapeAttr(f?.ja||key)}</span>${f?`<span class="gd-en">${escapeAttr(f.en)}</span>`:""}<span class="gd-n">${groups.get(key)}件</span></h3>`);
+      }
+      const prev=existing.get(p.slug);
+      if(prev)grid.append(prev);
+      else grid.insertAdjacentHTML("beforeend",card(p));
+      const el=grid.lastElementChild;
+      if(!first)first=el;
+      el.style.animationDelay=(cursor-start)*20+"ms";
+      cursor++;
     }
-    const el=elBySlug.get(p.slug);
-    if(el)el.style.order=String(index++);
+    more.hidden=cursor>=ordered.length;
+    more.textContent=`次の${Math.min(PAGE_SIZE,ordered.length-cursor)}件を見る（${cursor} / ${ordered.length}件表示中）`;
+    if(focus){
+      attachHearts();
+      first?.querySelector(".product-name-link")?.focus({preventScroll:true});
+      first?.scrollIntoView({block:"start"});
+    }
   }
-  // 表示順どおりに段階的にフェードインさせる（40枚目以降は同じ遅延で頭打ち）
-  [...grid.children].forEach(el=>{
-    const o=Number(el.style.order);
-    el.style.animationDelay=Number.isFinite(o)?(Math.min(o,40)*40)+"ms":"0ms";
-  });
+  more.onclick=()=>appendPage(true);
+  appendPage(false);
 }
 // 並び順チップ（単一選択：選択中を再クリックしても解除されない）
 function initOrderChips(){
@@ -379,7 +355,7 @@ function initOrderChips(){
     sortMode=c.dataset.val;
     trackFilter("order",sortMode);
     sync();
-    applyOrder();
+    safeRender();
   }));
   sync();
 }
@@ -406,14 +382,12 @@ function render(){
   const summary=document.getElementById("resultsSummary");
   summary.innerHTML=list.length?(filtered?`<b>${list.length}</b>件が見つかりました`:`全<b>${list.length}</b>件の香水`):"条件に合う香水がありません";
   document.getElementById("activeFam").textContent=state.family?FAM[state.family].ja:"";
-  // カードは常に元の並び（香調順）で書き出し、見た目の順序は applyOrder() の
-  // CSS order だけで決める。こうすると並び順を変えても innerHTML を触らずに済む。
-  grid.innerHTML=list.length?dividersHTML(list)+list.map(card).join("")
-    :`<div class="empty"><div class="big">条件に合う香水がありません</div>条件をゆるめるか、「reset all」で全件に戻せます。</div>`;
-  applyOrder();
+  displayCards(list,grid);
+  if(!list.length)grid.innerHTML=`<div class="empty"><div class="big">条件に合う香水がありません</div>条件をゆるめるか、「reset all」で全件に戻せます。</div>`;
   grid.setAttribute("aria-busy","false");
 }
 function showProductError(error){
+  document.getElementById("moreFragrances").hidden=true;
   console.error("香水一覧の表示に失敗しました",error);
   document.getElementById("resultsSummary").textContent="香水の表示に失敗しました";
   const grid=document.getElementById("grid");
