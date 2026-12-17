@@ -18,13 +18,23 @@ let azzaro = readFileSync(azzaroPath, 'utf8');
 azzaro = azzaro.replace(/<article class="p-item">(?:(?!<\/article>)[\s\S])*?href="\/items\/azzaro-wanted(?:-by-night)?-edp"[\s\S]*?<\/article>/g, '');
 azzaro = azzaro.replace(/掲載香水\d+本/g, '掲載香水2本').replace(/掲載\s*\d+本/g, '掲載2本').replace(/<script id="brand-inventory-jsonld" type="application\/ld\+json">[\s\S]*?<\/script>/, '');
 writeFileSync(azzaroPath, azzaro);
-for (const name of new Set(added.map(p => p.brand))) {
+// 月ごとの選定表に含まれない既存商品も、ブランド別の掲載漏れを補う。
+const affected = new Set(added.map(p => p.brand));
+for (const { name } of brands) {
+  const path = `public/brand-${slug(name)}.html`;
+  if (affected.has(name) || !existsSync(path)) continue;
+  const page = readFileSync(path, 'utf8');
+  if (products.some(p => p.brand === name && !page.includes(`href="/items/${p.slug}"`))) {
+    affected.add(name);
+  }
+}
+for (const name of affected) {
   const b = brands.find(b => b.name === name), items = products.filter(p => p.brand === name);
   const path = `public/brand-${slug(name)}.html`, url = `https://sillage.asutelu.com/brand-${slug(name)}.html`;
   let html;
   if (existsSync(path)) {
     html = readFileSync(path, 'utf8');
-    const missing = added.filter(p => p.brand === name && !html.includes(`href="/items/${p.slug}"`));
+    const missing = items.filter(p => !html.includes(`href="/items/${p.slug}"`));
     const last = html.lastIndexOf('</article>');
     if (last < 0) throw Error(`No existing product card boundary: ${path}`);
     html = html.slice(0, last + 10) + missing.map(card).join('') + html.slice(last + 10);
@@ -52,4 +62,4 @@ for (const name of new Set(added.map(p => p.brand))) {
   html = html.replace('</head>', `<script id="brand-inventory-jsonld" type="application/ld+json">${JSON.stringify(list).replace(/</g, '\\u003c')}</script></head>`);
   writeFileSync(path, html.replace(/[ \t]+$/gm, ''));
 }
-console.log(`Updated ${new Set(added.map(p => p.brand)).size} affected brand pages`);
+console.log(`Checked ${affected.size} affected brand pages`);

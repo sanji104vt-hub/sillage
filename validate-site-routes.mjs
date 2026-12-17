@@ -59,7 +59,26 @@ const columnPages = readdirSync("public/columns").filter((name) => name.endsWith
 const brandSource = JSON.parse(readFileSync("data/brands.json", "utf8"));
 if (brandPages.length !== brandSource.length) errors.push(`Expected ${brandSource.length} brand pages, got ${brandPages.length}`);
 if (!columnPages.length) errors.push("No column pages found");
-if (brandPages[0]) await expect(`/${brandPages[0]}`, 200);
+const seenBrands = new Set();
+for (const file of brandPages) {
+  const page = readFileSync('public/' + file, 'utf8');
+  const schemas = [...page.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)]
+    .map(m => JSON.parse(m[1]));
+  const name = schemas.find(s => s['@type'] === 'CollectionPage')?.about?.name;
+  if (!brandSource.some(b => b.name === name) || seenBrands.has(name)) {
+    errors.push(file + ': missing or duplicate brand identity');
+    continue;
+  }
+  seenBrands.add(name);
+  const expected = fragrances.filter(p => p.brand === name).map(p => p.slug);
+  const cards = [...page.matchAll(/<article class="p-item">([\s\S]*?)<\/article>/g)];
+  const linked = new Set(cards.map(m => m[1].match(/href="\/items\/([^"]+)"/)?.[1]));
+  const count = Number(page.match(/<p class="meta">[^<]*掲載\s*(\d+)\s*本/)?.[1]);
+  if (count !== expected.length || cards.length !== expected.length || expected.some(slug => !linked.has(slug))) {
+    errors.push(file + ': expected ' + expected.length + ' products; displayed ' + count + ', cards ' + cards.length + ', missing: ' + expected.filter(s=>!linked.has(s)).join(', '));
+  }
+}
+if (brandPages[0]) await expect('/' + brandPages[0], 200);
 if (columnPages[0]) await expect(`/columns/${columnPages[0].replace(/\.html$/, "")}`, 200);
 const workersResponse = await worker.fetch(new Request(`https://sillage.sanji-104vt.workers.dev/items/${fragrances[0].slug}`), env);
 if (workersResponse.status !== 301 || !workersResponse.headers.get("location")?.startsWith("https://sillage.asutelu.com/")) errors.push("workers.dev redirect mismatch");
