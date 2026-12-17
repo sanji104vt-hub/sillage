@@ -409,11 +409,11 @@ const COLUMNS = [
   body:["香水の香りは一定ではない。揮発の速い順に、トップノート（つけて数分〜10分）、ミドルノート（30分〜2時間)、ラストノート（数時間後〜)へと移り変わる。この三層構造を『香調ピラミッド』と呼ぶ。店頭でムエットに吹いた瞬間の香りはトップでしかなく、本当の印象はミドルからラストで決まる。",
    "トップは第一印象を担う華やかなパート。シトラスやハーブなど軽い香料が置かれることが多い。ミドルは香水の『顔』で、フローラルやスパイスなどそのフレグランスの個性が現れる。ラストは肌に残る土台で、ウッディやムスク、バニラなど重く長く続く香料が支える。残り香（シヤージュ）の印象は、ほぼここで決まる。",
    "だから試香では、つけてすぐ判断せず、最低でも数時間は肌で追ってほしい。本サイトの各商品カードにはこの三層を明記している。トップが好みでも、ラストが好みと違えば長くは愛用できない。逆に、トップが地味でもラストに惹かれる香りは、長く付き合える一本になりやすい。"]},
- {tag:"MEN'S", slug:"business-fragrance", visual:"business", title:"ビジネスで外さない香りの条件",
-  lead:"仕事の場で問われるのは、強さではなく節度。清潔感を最短で手に入れる選び方。",
-  body:["ビジネスシーンの香りは、自己主張ではなく配慮で選ぶ。原則は三つ。ひとつ、香調は清潔感のある系統——シトラス、アロマティック（フゼア)、軽いウッディ、ムスクが無難。甘いグルマンや濃厚なアンバーは魅力的だが、日中のオフィスでは重く感じられやすい。",
-   "ふたつ、濃度と量を抑える。オードトワレを1プッシュ、もしくは肌にごく近い距離でだけ香る『パーソナルスペース内』の強さに留める。会議室や商談の密室で香りが充満するのは、能力評価とは別のところで印象を損なう。香りは、相手が近づいたときに『清潔な人だ』と感じる程度がちょうどいい。",
-   "みっつ、季節に合わせる。夏は涼しげなアクアティックやシトラスで爽やかに、冬は乾いたウッディで落ち着いた品格を。迷うなら、ブルー ドゥ シャネルやアクア ディ ジオのような『万人が清潔だと感じる』定番から始めるのが安全だ。香りで個性を出すのは、信頼を得てからでも遅くない。"]},
+ {tag:"WORK STYLE", slug:"business-fragrance", visual:"business", title:"仕事用の香水の選び方",
+  lead:"柑橘の後に残る香りは、ハーブ、花、それとも甘さ？",
+  body:["仕事用の香水を買う前に、職場で香りを使えるか確認します。",
+   "試香紙を二枚用意し、似た出だしで後半の香料が違う二本を比べてみましょう。商品名と試した時間を書いておくと、あとから選びやすくなります。",
+   "休日に一本だけ試し、室内で強く感じるなら仕事にはつけていかない選択もあります。"]},
  {tag:"BASICS", slug:"concentration-guide", visual:"concentration", title:"EDT・EDP・パルファムの違い",
   lead:"濃いほど上質、長いほど優秀とは限らない。時間と距離から、自分に必要な濃度を選ぶ。",
   body:["EDT、EDP、パルファムは香料濃度の一般的な目安。ただしブランドを横断する厳密な境界ではなく、同じEDPでも広がり方や持続は異なる。","長く残ることと遠くまで香ることも別。仕事では肌の近くに留まる香り、屋外では短時間でも輪郭が出る香りが扱いやすい。","同じ名前のEDTとEDPも別作品として左右の手首で比較する。30分後と帰宅後のどちらが生活に合うかで決めたい。"]},
@@ -431,7 +431,7 @@ function editorialPreview(type){
   if(type==="concentration")return `<div class="editorial-preview"><svg viewBox="0 0 360 148" aria-hidden="true"><text x="20" y="26" fill="#77787e" font-size="9">CONCENTRATION</text>${[[55,42],[115,62],[175,86],[235,112]].map(([x,h],i)=>`<rect x="${x}" y="${132-h}" width="38" height="${h}" rx="6" fill="${i%2?'#c9b558':'#c4889c'}" opacity=".75"/>`).join("")}<text x="56" y="143" fill="#77787e" font-size="8">EDC</text><text x="116" y="143" fill="#77787e" font-size="8">EDT</text><text x="176" y="143" fill="#77787e" font-size="8">EDP</text><text x="230" y="143" fill="#77787e" font-size="8">PARFUM</text></svg></div>`;
   if(type==="matrix")return `<div class="editorial-preview"><svg viewBox="0 0 360 148" aria-hidden="true"><text x="20" y="25" fill="#77787e" font-size="9">SEASON × SCENE</text><g transform="translate(58 38)"><rect width="118" height="42" rx="7" fill="#6c98ad" opacity=".35"/><rect x="126" width="118" height="42" rx="7" fill="#c9b558" opacity=".35"/><rect y="50" width="118" height="42" rx="7" fill="#8d6f64" opacity=".35"/><rect x="126" y="50" width="118" height="42" rx="7" fill="#c4889c" opacity=".35"/></g></svg></div>`;
   if(type==="flow")return `<div class="editorial-preview"><svg viewBox="0 0 360 148" aria-hidden="true"><text x="20" y="27" fill="#77787e" font-size="9">5 STEP FLOW</text>${[30,96,162,228,294].map((x,i)=>`<circle cx="${x}" cy="79" r="19" fill="none" stroke="${i<3?'#c9b558':'#c4889c'}"/><text x="${x-7}" y="83" fill="#d8d5ce" font-size="9">0${i+1}</text>${i<4?`<path d="M${x+22} 79h20" stroke="#55565b"/>`:""}`).join("")}</svg></div>`;
-  return `<div class="editorial-preview"><svg viewBox="0 0 360 148" aria-hidden="true"><text x="20" y="27" fill="#77787e" font-size="9">EDITORIAL GRAPH</text><g transform="translate(22 50)">${[["清潔感",92],["落ち着き",78],["拡散",32]].map(([n,w],i)=>`<text x="0" y="${i*25+8}" fill="#77787e" font-size="8">${n}</text><rect x="48" y="${i*25}" width="${w*2.55}" height="9" rx="5" fill="${i===2?'#c4889c':'#c9b558'}" opacity=".8"/>`).join("")}</g></svg></div>`;
+  return type==="business" ? '<div class="editorial-preview" style="padding:1.5rem;text-align:center;line-height:2">柑橘のあとに残る香りで比較<br>ハーブ ／ アイリス ／ 甘さ</div>' : "";
 }
 
 function buildGuide(){

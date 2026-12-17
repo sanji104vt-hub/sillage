@@ -1,4 +1,5 @@
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { japanSlug, japanPairs, pairCss, japanDate } from "./data/japanese-brand-guide.mjs";
 import { dirname, join } from "node:path";
 import { loadFragrances } from "./lib/fragrance-data.mjs";
 import { renderSizePicker, sizePickerAssets, sizeLabel } from "./lib/size-picker.mjs";
@@ -364,7 +365,7 @@ function renderTaxFreeGuide() {
     "Fragrance was classified as a consumable through 31 October 2026. The &yen;500,000 consumables cap and the separate item categories are removed for purchases from 1 November 2026.",
     [
       ["/en/fragrances/", "Fragrances with Japanese retail prices"],
-      ["/en/guides/best-japanese-perfume-brands/", "Japanese brands you can only find here"],
+      ["/en/guides/best-japanese-perfume-brands/", "Compare Japanese perfume brands"],
       ["/en/guides/perfume-shopping-tokyo/", "Where to buy in Tokyo"],
     ],
   )}</main><footer><a href="/en/">Sillage</a> · Japan Fragrance Guide</footer></body></html>`;
@@ -372,8 +373,9 @@ function renderTaxFreeGuide() {
 
 function renderJapaneseBrandsGuide() {
   const canonical = `${SITE}/en/guides/best-japanese-perfume-brands/`;
-  const headline = "Japanese Perfume Brands to Explore in Japan";
-  const description = "An editorial introduction to six well-documented Japanese fragrance brands, with official links and practical notes for travelers shopping in Japan.";
+  const headline = "Japanese Perfume Brands: Six Scents to Try in Pairs";
+  const description = "Compare tea with soap, hinoki with spiced woods, and two takes on citrus. Use the Japanese names at the counter, then explore six fragrance houses in Japan.";
+  const pairs = japanPairs(new Map(localizedProducts.map(p=>[p.slug,p])), esc, true);
   const brands = [
     { name: "SHIRO", nameJa: "シロ", href: "https://shiro-shiro.jp/ec/Facet?category_0=11ae1111000", text: "A Japanese beauty brand with a broad fragrance collection. Savon Eau de Parfum is one familiar entry point; check the official Japan site for current sizes and prices." },
     { name: "J-Scent", nameJa: "ジェイセント", href: "https://luzfragrance.com/j-scent/", extra: "https://j-scent-global.com/", text: "A fragrance line developed around images and cultural references associated with Japan. The official global site is useful for visitors who want English-language brand context." },
@@ -390,9 +392,9 @@ function renderJapaneseBrandsGuide() {
     const url = brandHasDetail(entry.key) ? brandRouteEn(entry) : entry.products[0].routeEn;
     return `<p class="brand-guide-cta"><a href="${esc(url)}">${entry.products.length} ${esc(brand.name)} fragrance${entry.products.length === 1 ? "" : "s"} on Sillage &rarr;</a></p>`;
   })()}<p><a href="${esc(brand.href)}" target="_blank" rel="noopener noreferrer">Official site <span aria-hidden="true">↗</span></a>${brand.extra ? ` · <a href="${esc(brand.extra)}" target="_blank" rel="noopener noreferrer">Official global site <span aria-hidden="true">↗</span></a>` : ""}</p></article>`).join("");
-  const article = articleLd({ headline, description, canonical, modified: "2026-08-26" });
+  const article = articleLd({ headline, description, canonical, modified: japanDate });
   const breadcrumb = breadcrumbLd([{ name: "Sillage", url: `${SITE}/en/` }, { name: "Japanese perfume brands", url: canonical }]);
-  return `<!DOCTYPE html><html lang="en"><head>${head({ title: `${headline} | Sillage`, description, canonical, jaPath: null, ogType: "article" })}<script type="application/ld+json">${json(article)}</script><script type="application/ld+json">${json(breadcrumb)}</script>${sharedCss}${guideCss}<style>.brand-guide-cta a{color:var(--gold);font-weight:500}.brand-guides{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;padding-bottom:88px}.brand-guide{background:var(--panel);border-top:2px solid var(--gold);padding:28px}.brand-guide h2{font:500 30px "Bodoni Moda",serif;margin:0}.brand-guide .number{color:var(--gold);font:italic 18px "Cormorant",serif}.brand-guide a{color:var(--gold);text-underline-offset:4px}@media(max-width:720px){.brand-guides{grid-template-columns:1fr}}</style></head><body data-page-type="column" data-column-slug="best-japanese-perfume-brands" data-column-title="${esc(headline)}" data-column-category="brands"><script defer src="/assets/analytics.js"></script><header class="topbar"><a class="logo" href="/en/">Sillage</a><a class="language" href="/" hreflang="ja" lang="ja">日本語版へ</a></header><main><header class="guide-hero"><div class="wrap"><p class="eyebrow">Japan fragrance culture</p><h1>${headline}</h1><p class="lede">${description}</p><p>This is not a popularity ranking. We selected brands with accessible official information and a clear connection to fragrance in Japan. Product availability may change, so use the official links before visiting or buying.</p>${guideLinks()}</div></header><section class="section"><div class="wrap"><div class="brand-guides">${cards}</div><div class="notice"><h2>How to use this guide</h2><p>Start with the brand concept, then test on paper and skin if possible. Japanese names remain visible to make store communication easier. Sillage does not create product pages for items that are absent from its source database.</p><p>Plan by city with the verified <a href="/en/guides/perfume-shopping-tokyo/">Tokyo</a>, <a href="/en/guides/perfume-shopping-kyoto/">Kyoto</a> and <a href="/en/guides/perfume-shopping-osaka/">Osaka</a> guides.</p></div></div></section>${guideCta(
+  return `<!DOCTYPE html><html lang="en"><head>${head({ title: `${headline} | Sillage`, description, canonical, jaPath: null, ogType: "article" })}<script type="application/ld+json">${json(article)}</script><script type="application/ld+json">${json(breadcrumb)}</script>${sharedCss}${guideCss}<style>${pairCss}.brand-guide-cta a{color:var(--gold);font-weight:500}.brand-guides{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;padding-bottom:88px}.brand-guide{background:var(--panel);border-top:2px solid var(--gold);padding:28px}.brand-guide h2{font:500 30px "Bodoni Moda",serif;margin:0}.brand-guide .number{color:var(--gold);font:italic 18px "Cormorant",serif}.brand-guide a{color:var(--gold);text-underline-offset:4px}@media(max-width:720px){.brand-guides{grid-template-columns:1fr}}</style></head><body data-page-type="column" data-column-slug="best-japanese-perfume-brands" data-column-title="${esc(headline)}" data-column-category="brands"><script defer src="/assets/analytics.js"></script><header class="topbar"><a class="logo" href="/en/">Sillage</a><a class="language" href="/columns/${japanSlug}" hreflang="ja" lang="ja">日本語の特集へ</a></header><main><header class="guide-hero"><div class="wrap"><p class="eyebrow">Japan fragrance culture</p><h1>${headline}</h1><p class="lede">${description}</p><p>This is not a popularity ranking. We selected brands with accessible official information and a clear connection to fragrance in Japan. Product availability may change, so use the official links before visiting or buying.</p>${guideLinks()}</div></header><section class="section"><div class="wrap"><h2>Pick one pair to try</h2><p>Use a separate strip for each fragrance. Write the name on the back, then smell both again away from the counter. The questions below are our suggestions, not wear-test results.</p>${pairs}<p class="jp-note" lang="ja"><a href="/columns/${japanSlug}">日本語で6本の比較を読む →</a></p><h2>Six houses to explore</h2><p>Four houses below are in the pairs above. SHOLAYERED and Parfum Satori are additional stops for exploring in Japan.</p><div class="brand-guides">${cards}</div><div class="notice"><h2>How to use this guide</h2><p>Start with the brand concept, then test on paper and skin if possible. Japanese names remain visible to make store communication easier. Sillage does not create product pages for items that are absent from its source database.</p><p>Plan by city with the verified <a href="/en/guides/perfume-shopping-tokyo/">Tokyo</a>, <a href="/en/guides/perfume-shopping-kyoto/">Kyoto</a> and <a href="/en/guides/perfume-shopping-osaka/">Osaka</a> guides.</p></div></div></section>${guideCta(
     "Start with what you can buy",
     "These Japanese fragrances have English pages on Sillage, with notes, sizes and Japanese retail prices.",
     [
@@ -455,15 +457,19 @@ ${sourceList ? `<section class="section"><p class="eyebrow">References</p><h2>So
 </main><footer><a href="/en/fragrances/">Back to fragrances</a><br>Information is based on the same product record used by the Japanese Sillage site.</footer></body></html>`;
 }
 
-if (process.argv.includes("--tax-free-only")) {
+function writeGuideWithIcons(path, generated) {
+  const icons = readFileSync(path, "utf8").match(/<(?:link\b[^>]*rel="(?:icon|apple-touch-icon|manifest)"[^>]*|meta\b[^>]*name="theme-color"[^>]*)>/g) || [];
+  const missing = [...new Set(icons)].filter(tag => !generated.includes(tag));
+  write(path, generated.replace("<!-- Google tag", missing.join("\n") + "\n<!-- Google tag"));
+}
+
+if (process.argv.includes("--japanese-brands-only")) {
+  writeGuideWithIcons("public/en/guides/best-japanese-perfume-brands/index.html", renderJapaneseBrandsGuide());
+  writeGuideWithIcons("public/en/guides/tax-free-perfume-shopping-japan/index.html", renderTaxFreeGuide());
+} else if (process.argv.includes("--tax-free-only")) {
   const path = "public/en/guides/tax-free-perfume-shopping-japan/index.html";
-  // Keep the existing post-build icon tags when rebuilding this guide alone.
-  const existing = readFileSync(path, "utf8");
-  const icons = existing.match(/<(?:link\b[^>]*rel="(?:icon|apple-touch-icon|manifest)"[^>]*|meta\b[^>]*name="theme-color"[^>]*)>/g) || [];
-  const generated = renderTaxFreeGuide();
-  const missingIcons = [...new Set(icons)].filter((tag) => !generated.includes(tag));
-  const html = generated.replace("<!-- Google tag", `${missingIcons.join("\n")}\n<!-- Google tag`);
-  write(path, html);
+  writeGuideWithIcons(path, renderTaxFreeGuide());
+  // Preserve the existing icons during partial builds.
   write("public/data/tax-free-system.json", readFileSync("data/tax-free-system.json", "utf8"));
   console.log("Generated tax-free guide only; other pages unchanged.");
 } else {

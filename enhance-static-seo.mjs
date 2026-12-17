@@ -246,7 +246,7 @@ for (const path of files) {
     html = replaceJsonLd(html, (data) => data?.["@type"] === "Article", (data) => ({
       ...data,
       datePublished: data.datePublished || ARTICLE_PUBLISHED,
-      dateModified: ARTICLE_MODIFIED,
+      dateModified: data.dateModified || ARTICLE_MODIFIED,
       ...(!data.image && image ? { image } : {}),
     }));
     html = addShareTools(html, title, canonical, '<a class="backhome"');
