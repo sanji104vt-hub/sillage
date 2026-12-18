@@ -39,7 +39,7 @@ function syncJsonLd(html) {
         value.name = copy.shortName;
         value.alternateName = copy.readingName;
         value.url = copy.siteUrl;
-        value.logo = `${copy.siteUrl.replace(/\/$/, "")}/ogp-default.png`;
+        value.logo = `${copy.siteUrl.replace(/\/$/, "")}/apple-touch-icon.png`;
         value.description = copy.description;
       } else if (value["@type"] === "CollectionPage") {
         value.name = `${copy.shortName} 掲載香水一覧`;

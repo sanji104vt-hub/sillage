@@ -78,8 +78,8 @@ export function japanPairs(products, esc, en=false) {
   return duos.map(({en:title,cue,pair}, i)=>{
     const cards=pair.map(([slug,name,notes])=>{
       const p=products.get(slug);
-      if (!p || (en && !p.routeEn)) throw Error("Missing comparison product: "+slug);
-      return `<a href="${en?p.routeEn:"/items/"+slug}"><img src="/img/products/${slug}.png" alt="" width="112" height="112" loading="lazy"><span>${esc(en?p.brandEn:p.brand)}</span><strong>${esc(en?p.nameEn:name)} →</strong>${en?"":"<small>"+esc(notes)+"</small>"}</a>`;
+      if (!p || (en && (!p.routeEn || !p.nameJa))) throw Error("Missing comparison product: "+slug);
+      return `<a href="${en?p.routeEn:"/items/"+slug}"><img src="/img/products/${slug}.png" alt="" width="112" height="112" loading="lazy"><span>${esc(en?p.brandEn:p.brand)}</span><strong>${esc(en?p.nameEn:name)} →</strong>${en?'<small lang="ja">'+esc(p.nameJa)+"</small>":"<small>"+esc(notes)+"</small>"}</a>`;
     }).join("");
     return `<section class="jp-pair"><h${en?3:2}>${en?esc(title):["石けんとお茶","ヒノキと木のブレンド","柑橘と、花や水の香り"][i]}</h${en?3:2}>${en?"<p>"+esc(cue)+"</p>":""}<div>${cards}</div></section>`;
   }).join("");

@@ -42,7 +42,7 @@ const TITLE = `京都で香水を選ぶ：デパートから町屋、寺町ま�
 const DESCRIPTION = `京都の香水店${SHOP_COUNT}店を、カスタム調合・セレクトショップ・百貨店・和の香りに分けてSillage編集部がキュレーション。地図と実測データつき。`;
 const PUBLISHED = "2026-08-01T09:00:00+09:00";
 const MODIFIED = "2026-08-01T09:00:00+09:00";
-const OGP_IMAGE = `${SITE}/ogp-default.png`;
+const OGP_IMAGE = `${SITE}/img/ogp/sillage-guide.png`;
 
 // 記事内で言及される店舗と、shops.json のslugの対応。1つの見出しに複数店舗が
 // 含まれるケース(My Only 3店、Le Labo 2店、高島屋2ブランド、大丸2エントリ、伊勢丹2エントリ)

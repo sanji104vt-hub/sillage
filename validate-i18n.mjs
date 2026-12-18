@@ -186,6 +186,13 @@ assert(!taxFreeGuide.includes('hreflang="ja"'), "Tax-free guide must not invent 
 
 const japaneseBrandsGuide = read("public/en/guides/best-japanese-perfume-brands/index.html");
 assert((japaneseBrandsGuide.match(/<article class="brand-guide">/g) || []).length === 6, "Japanese brands guide must contain exactly six sourced brands");
+const counterCards = [...japaneseBrandsGuide.matchAll(/<section class="jp-pair">([\s\S]*?)<\/section>/g)];
+assert(counterCards.length === 3, "Expected three Japanese perfume comparisons");
+for (const [, pair] of counterCards) {
+  const names = [...pair.matchAll(/<small lang="ja">([^<]+)<\/small>/g)];
+  assert(names.length === 2 && names.every(([, name]) => /[ぁ-んァ-ン一-龯]/.test(name)), "Each pair needs two Japanese product names for store visits");
+}
+assert(japaneseBrandsGuide.includes('property="og:image" content="' + SITE + '/img/ogp/japan-guide-en.png"'), "English feature share image missing");
 assert(japaneseBrandsGuide.includes('"@type":"Article"') && japaneseBrandsGuide.includes('"@type":"BreadcrumbList"'), "Japanese brands guide structured data incomplete");
 assert(!japaneseBrandsGuide.includes('hreflang="ja" href="https://sillage.asutelu.com/columns/'), "Japanese brands guide must not invent a Japanese counterpart");
 assert(japaneseBrandsGuide.includes('data-column-slug="best-japanese-perfume-brands"'), "Japanese brands guide analytics attributes missing");
