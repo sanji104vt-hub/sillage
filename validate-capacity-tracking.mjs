@@ -18,7 +18,7 @@ for (const lang of ['ja', 'en']) {
     const raw = shop === 'rakuten';
     const offer = {dataset:{productId:'test-1',volumeMl:'100'}};
     const link = {href:'https://example.com/product',dataset:raw ? {} : {productId:'test-1',volumeMl:'100',purchaseShop:shop},classList:{contains:() => shop==='official'},closest:q => q==='[data-size-picker]' ? picker : q==='.size-affiliate' && raw ? offer : null};
-    const target = {closest:q => q==='a[data-store-link]' ? null : q==='a.buy' && raw ? null : link};
+    const target = {closest:q => q==='a[data-store-link]' || q==='a[data-guide-product]' ? null : q==='a.buy' && raw ? null : link};
     const document = {body,documentElement:{lang},querySelector:() => body,querySelectorAll:q => q==='[data-size-picker]' ? [picker] : q==='.purchase-bottom' ? [] : raw ? [] : [link],addEventListener:(name,fn) => {if(name==='click')documentListeners.push(fn);}};
     const window = {gtag:(...args) => events.push(args)};
     const context = {document,window,location:{pathname:lang==='ja'?'/items/test-1':'/en/fragrances/test/test/'}};

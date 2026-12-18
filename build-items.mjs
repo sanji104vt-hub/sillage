@@ -355,7 +355,7 @@ ${sizePickerAssets}
 <meta name="description" content="${escape(desc)}">
 <meta name="google-site-verification" content="UucVcbwbG6YhXKLVS3GGS8nVk_egyJCLywDHkw6J-5Q" />
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-60BQRQWB5M"></script>
+<script async src="/assets/ga-loader.js" data-ga-id="G-60BQRQWB5M"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}

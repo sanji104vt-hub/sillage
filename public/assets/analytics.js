@@ -60,10 +60,22 @@
       if (!target || !target.closest) return;
       var storeLink = target.closest("a[data-store-link]");
       if (storeLink) {
-        track(attr(storeLink, "data-store-link") === "maps" ? "store_map_click" : "store_official_click", {
+        var kind = attr(storeLink, "data-store-link");
+        track(kind === "maps" ? "store_map_click" : kind === "brand" ? "store_brand_click" : "store_official_click", {
           store_id: attr(storeLink, "data-store-id"),
-          city: attr(storeLink, "data-store-city"),
+          city: attr(storeLink, "data-store-city") || attr(document.body, "data-city-guide"),
           page_type: PAGE_TYPE,
+          transport_type: "beacon",
+        });
+        return;
+      }
+      var choice = target.closest("a[data-guide-product]");
+      if (choice) {
+        track("guide_product_click", {
+          city: attr(document.body, "data-city-guide"),
+          item_slug: attr(choice, "data-guide-product"),
+          store_id: attr(choice, "data-store-id"),
+          button_position: "city_shortlist",
           transport_type: "beacon",
         });
         return;
@@ -71,11 +83,20 @@
       var buy = target.closest("a.buy");
       // Capacity links are tracked once by size-picker.js, in both languages.
       if (!buy || buy.closest('[data-size-picker]')) return;
-      var isOfficial = buy.classList.contains("buy-official");
+      if (buy.classList.contains("size-return-link") || !/^https?:/.test(buy.href) || (buy.origin && buy.origin === location.origin)) return;
+      var shop = attr(buy, "data-purchase-shop") || (buy.classList.contains("buy-official") ? "official" : "rakuten");
+      if (!["official", "amazon", "rakuten"].includes(shop)) return;
       var params = itemParamsFrom(buy);
       params.page_type = PAGE_TYPE;
       params.transport_type = "beacon";
-      track(isOfficial ? "official_click" : "rakuten_click", params);
+      params.purchase_shop = shop;
+      params.product_id = params.item_slug;
+      params.button_position = buy.dataset.buttonPosition || buy.dataset.position || (PAGE_TYPE === "item" ? "hero" : "card");
+      // Japanese details have their own purchase listener; size links use size-picker.js.
+      if (PAGE_TYPE === "item" && params.item_slug && document.documentElement.lang === "en") {
+        track("purchase_link_click", params);
+      }
+      track(shop + "_click", params);
     } catch (_) { /* 同上 */ }
   });
 

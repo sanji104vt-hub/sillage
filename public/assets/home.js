@@ -46,9 +46,9 @@ const PURCHASE_SHOPS=[
 const state={family:null,scene:null,season:null,gender:null,price:null};
 // 絞り込みの利用状況。「色で選ぶ」が実際に使われているかを見るために送る。
 // analytics.js が読み込まれていない場合は何もしない。
-function trackFilter(type,value){
+function trackFilter(type,value,source="chips"){
   if(typeof window.SillageTrack!=="function")return;
-  window.SillageTrack("filter_use",{filter_type:type,filter_value:String(value||"")});
+  window.SillageTrack("filter_use",{filter_type:type,filter_source:source,filter_value:String(value||"")});
 }
 // 並び順は「絞り込み条件」ではないので state には入れない。
 // state に混ぜると render() の filtered 判定（Object.values(state).some(Boolean)）が
@@ -123,7 +123,7 @@ function setHub(famKey){
 }
 function toggleFamily(k){
   state.family=state.family===k?null:k;
-  if(state.family)trackFilter("family",state.family);
+  if(state.family)trackFilter("family",state.family,"wheel");
   safeRender();
 }
 
@@ -178,6 +178,7 @@ function initFilterShortcuts(){
       const field=button.dataset.filterField,value=button.dataset.filterValue;
       if(!(field in state))return;
       state[field]=state[field]===value?null:value;
+      if(state[field])trackFilter(field,value,"shortcut");
       safeRender();
       document.getElementById("fragrances").scrollIntoView({behavior:prefersReducedMotion()?"auto":"smooth",block:"start"});
     });
@@ -239,7 +240,7 @@ function card(p){
   // 実URLがある窓口のボタンだけを組み立てる（商品詳細ページと同じ判定）
   const buyButtons=PURCHASE_SHOPS
     .filter(s=>p.purchaseLinks?.[s.key]?.url)
-    .map(s=>`<a class="${s.cls}" href="${p.purchaseLinks[s.key].url}" target="_blank" rel="${s.rel}">${s.label} ↗</a>`)
+    .map(s=>`<a class="${s.cls}" data-purchase-shop="${s.key}" href="${p.purchaseLinks[s.key].url}" target="_blank" rel="${s.rel}">${s.label} ↗</a>`)
     .join("");
   return`
   <article class="card" style="--family:${c};--fam-surface:${f.surface};--fam-panel:${f.panel}"
@@ -353,7 +354,7 @@ function initOrderChips(){
   chips.forEach(c=>c.addEventListener("click",()=>{
     if(sortMode===c.dataset.val)return;
     sortMode=c.dataset.val;
-    trackFilter("order",sortMode);
+    trackFilter("order",sortMode,"sort");
     sync();
     safeRender();
   }));
@@ -452,7 +453,7 @@ function buildGuide(){
       <p class="gdesc">${f.desc}</p>
       <span class="gmore">この香りの香水を見る →</span>`;
     c.onclick=()=>{
-      state.family=f.key; render();
+      state.family=f.key;trackFilter("family",state.family,"related"); render();
       document.querySelector(".filters").scrollIntoView({behavior:"smooth"});
     };
     box.appendChild(c);
@@ -597,7 +598,7 @@ function buildTimeline(){
           <span class="tfam" style="background:${f.color}">${f.ja}</span>
           <span class="tbrand">${p.brand}</span>
           <span class="tname">${p.name}</span>`;
-        c.onclick=()=>{state.family=p.family;render();
+        c.onclick=()=>{state.family=p.family;trackFilter("family",state.family,"related");render();
           document.querySelector(".filters").scrollIntoView({behavior:"smooth"})};
         items.appendChild(c);
       });
@@ -809,7 +810,7 @@ function openFavorites(){
     el.onclick=()=>{
       const d=JSON.parse(el.dataset.favPerf.replace(/&#39;/g,"'"));
       const p=PERFUMES.find(x=>x.brand===d.brand&&x.name===d.name);
-      if(p){state.family=p.family;closeBrandModal();render();
+      if(p){state.family=p.family;trackFilter("family",state.family,"related");closeBrandModal();render();
         document.querySelector(".filters").scrollIntoView({behavior:"smooth"});}
     };
   });
@@ -939,7 +940,7 @@ function openBrandModal(b){
     favBtn.querySelector("span").textContent=nowOn?"気になるリストから外す":"気になるブランドに追加";
   };
   m.querySelectorAll(".fpitem").forEach(el=>{
-    el.onclick=()=>{state.family=el.dataset.fam;closeBrandModal();render();
+    el.onclick=()=>{state.family=el.dataset.fam;trackFilter("family",state.family,"related");closeBrandModal();render();
       document.querySelector(".filters").scrollIntoView({behavior:"smooth"});};
   });
 }
@@ -1412,7 +1413,7 @@ function renderMtl(evs){
     el.onclick=()=>{
       const [br,nm]=el.dataset.perf.split("|");
       const p=PERFUMES.find(x=>x.brand===br&&x.name===nm);
-      if(p){state.family=p.family;render();
+      if(p){state.family=p.family;trackFilter("family",state.family,"related");render();
         document.querySelector(".filters").scrollIntoView({behavior:"smooth"});}
     };
   });

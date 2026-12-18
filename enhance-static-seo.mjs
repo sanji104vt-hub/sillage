@@ -44,7 +44,7 @@ function addShareTools(html, title, canonical, marker) {
 }
 
 const GA4 = `<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=${GA4_ID}"></script>
+<script async src="/assets/ga-loader.js" data-ga-id="${GA4_ID}"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
